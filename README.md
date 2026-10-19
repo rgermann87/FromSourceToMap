@@ -43,7 +43,9 @@ Required questions & steps:
 - Daten in bestimmte Programme (Nodegoat) hochladen
 
 Required Programs and Tools:
-- Nodegoat 
+- Nodegoat
+
+Beispiel: ![ReisetagebücherPrototyp](images/2026_10_19_ScreenshotNodegoat.png)
 
 # Step 4
 Required questions & steps:
