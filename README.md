@@ -11,9 +11,43 @@ Source:
 Further Source (Textedition):
 - https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts.
 
+Examples of visualizations are already available in the following online editions:
+- https://www.johannconradfischer.com/de/
+- https://edition-humboldt.de/index.xql?l=de
 
-#
+# Step 1 Create and/or Analyze Data
+It depends on the type of text you have. 
 
+Required questions & steps:
+- Is it already in the form of a raw transcript, or not?
+- Have the place names already been tagged?
+- What are the registers like (do they contain the information needed for such a task)?
+- Are the data usable? 
+
+Required Programs and Tools:
+- Oxygen
+- Maybe Transkribus
+- Maybe Python
+
+
+# Step 2 Extract Data
+Required questions & steps:
+- Decide which data will ultimately be used.
+- Create the data for further processing into a list (Excel or, better yet, CSV)
+  
+Required Programs and Tools:
+- Python
+
+# Step 3 Create a Visualization
+Required questions & steps:
+- Daten in bestimmte Programme (Nodegoat) hochladen
+
+Required Programs and Tools:
+- Nodegoat 
+
+# Step 4
+Required questions & steps:
+- Present the visualization on the website in some way.
 
 
 
