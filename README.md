@@ -28,6 +28,7 @@ Required Programs and Tools:
 - Oxygen
 - Maybe Transkribus
 - Maybe Python
+- API was used for registration of places
 
 
 # Step 2 Extract Data
