@@ -1,5 +1,5 @@
-## Step 1: Create and/or Analyse Data
-# Data
+# Step 1: Create and/or Analyse Data
+## Data
 
 In our example, we already have a transcription, or rather a prototype of the edition. In two of the documents:
 - Most places are already tagged.
