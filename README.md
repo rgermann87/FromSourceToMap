@@ -11,7 +11,7 @@ A public website with further documentation and results is planned.
 The source code in this repository is licensed under the [MIT License](LICENSE).
 
 
-## Workflow Visualization of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
+### Workflow Visualization of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
 # Short Description
 This is a subproject of the Basel Edition of the Bernoulli Correspondence (BEBB); in addition to the letters, it also includes other texts—among them three travel diaries by various members of the Bernoulli family.
 These reports are to be visualized on a map. As part of the DH-Lab course at Unibe (Fall 2026), a workflow is to be created and documented.
