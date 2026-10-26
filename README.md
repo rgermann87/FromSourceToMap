@@ -1,3 +1,18 @@
+## Project Status
+# This project is currently under development.
+
+The repository contains work in progress, including documentation, scripts, and data processing workflows. The content is subject to changes and may not yet be complete.
+
+A public website with further documentation and results is planned.
+
+# Licence and Usage
+
+All rights reserved unless otherwise stated.
+
+The materials in this repository are currently provided for documentation and review purposes. Reuse, modification, and redistribution require prior permission from the author.
+
+A suitable open licence may be added when the project is officially published.
+
 ## Workflow Visualization of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
 # Short Description
 This is a subproject of the Basel Edition of the Bernoulli Correspondence (BEBB); in addition to the letters, it also includes other texts—among them three travel diaries by various members of the Bernoulli family.
