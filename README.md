@@ -5,13 +5,6 @@ The repository contains work in progress, including documentation, scripts, and 
 
 A public website with further documentation and results is planned.
 
-# Licence and Usage
-
-All rights reserved unless otherwise stated.
-
-The materials in this repository are currently provided for documentation and review purposes. Reuse, modification, and redistribution require prior permission from the author.
-
-A suitable open licence may be added when the project is officially published.
 
 ## Workflow Visualization of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
 # Short Description
@@ -67,5 +60,11 @@ Beispiel: ![ReisetagebücherPrototyp](images/2026_10_19_ScreenshotNodegoat.png)
 Required questions & steps:
 - Present the visualization on the website in some way.
 
+# Licence and Usage
 
+All rights reserved unless otherwise stated.
+
+The materials in this repository are currently provided for documentation and review purposes. Reuse, modification, and redistribution require prior permission from the author.
+
+A suitable open licence may be added when the project is officially published.
 
