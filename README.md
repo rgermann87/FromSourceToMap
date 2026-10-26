@@ -15,7 +15,7 @@ The aim is to visualise the locations mentioned in these travel diaries on a map
 As part of the DH Lab course at the University of Bern (Autumn Semester 2026), a workflow will be developed and documented.
 
 ## Source:
-- Jakob I Bernoulli (1655-1683) = [Reisebüchlein von Jakob I Bernoulli](https://www.e-manuscripta.ch/bau/content/titleinfo/3526103)
+- Jakob I Bernoulli (1655-1705) = [Reisebüchlein von Jakob I Bernoulli](https://www.e-manuscripta.ch/bau/content/titleinfo/3526103)
 - Niclaus I Bernoulli (1687-1759) = [Reisebüchlein von Niklaus I Bernoulli](https://www.e-manuscripta.ch/content/titleinfo/4296175)
 - Johann II Bernoulli (1710-1790) = Faksimile are not yet available.
   
@@ -45,17 +45,25 @@ The first step depends on the type and state of the available source material.
   
 
 # Step 3 Create a Visualization
+
+## Questions and tasks:
 Required questions & steps:
-- Daten in bestimmte Programme (Nodegoat) hochladen
+- Import the extracted data into a visualisation platform such as Nodegoat.
+- Configure the data model and geographical visualisation.
+- Distinguish between locations visited and locations merely mentioned in the travel diaries.
 
-Required Programs and Tools:
+## Required software and tools:
 - Nodegoat
-
-Beispiel: ![ReisetagebücherPrototyp](images/2026_10_19_ScreenshotNodegoat.png)
+- 
+## Example: Prototype of the travel diary visualisation
+![ReisetagebücherPrototyp](images/2026_10_19_ScreenshotNodegoat.png)
 
 # Step 4
+
+## Questions and tasks:
 Required questions & steps:
-- Present the visualization on the website in some way.
+- Explore options for embedding or presenting the visualisation on a public website.
+- Document the workflow and make the results accessible.
 
 
 ## Licence 
