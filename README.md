@@ -31,7 +31,7 @@ Required Programs and Tools:
 - API from geonames was used for registration of places
 
 
-# Step 2 Extract Data
+# [Step 2] Extract Data (Step_2_ExtractData/extractData.md)
 Required questions & steps:
 - Decide which data will ultimately be used.
 - Create the data for further processing into a list (Excel or, better yet, CSV)
