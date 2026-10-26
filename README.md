@@ -1,56 +1,84 @@
-## Workflow Visualization of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
-# Short Description
-This is a subproject of the Basel Edition of the Bernoulli Correspondence (BEBB); in addition to the letters, it also includes other texts—among them three travel diaries by various members of the Bernoulli family.
-These reports are to be visualized on a map. As part of the DH-Lab course at Unibe (Fall 2026), a workflow is to be created and documented.
+## Project Status
 
-Source:
-- Jakob I Bernoulli (1655-1683) = Reisebüchlein von Jakob I Bernoulli: https://www.e-manuscripta.ch/bau/content/titleinfo/3526103
-- Niclaus I Bernoulli (1687-1759) = Reisebüchlein von Niklaus I Bernoulli: https://www.e-manuscripta.ch/content/titleinfo/4296175
-- Johann II Bernoulli (1710-1790) = Faksimile are not available yet.
-  
-Further Source (Textedition):
-- https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts.
+**This project is currently under development.**
 
-Examples of visualizations are already available in the following online editions:
-- https://www.johannconradfischer.com/de/
-- https://edition-humboldt.de/index.xql?l=de
+The repository contains work in progress, including documentation, scripts, and data processing workflows. The content is subject to change and may not yet be complete.
 
-# [Step 1 Create and/or Analyze Data](Step_1_CreateAnalyzeData/CreateAnalyzeData.md)
-It depends on the type of text you have. 
+A public website with further documentation and results is planned.
 
-Required questions & steps:
-- Is it already in the form of a raw transcript, or not?
+## Workflow: Visualisation of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
+
+### Short Description
+
+This is a subproject of the Basel Edition of the Bernoulli Correspondence (BEBB). In addition to letters, the edition also includes other texts, among them three travel diaries written by different members of the Bernoulli family.
+
+The aim is to visualise the locations mentioned in these travel diaries on a map, distinguishing between places visited and places merely mentioned.
+
+As part of the DH Lab course at the University of Bern (Autumn Semester 2026), a workflow will be developed and documented.
+
+### Sources
+
+- **Jakob I Bernoulli (1655–1705):** [Reisebüchlein von Jakob I Bernoulli](https://www.e-manuscripta.ch/bau/content/titleinfo/3526103)
+- **Niclaus I Bernoulli (1687–1759):** [Reisebüchlein von Niklaus I Bernoulli](https://www.e-manuscripta.ch/content/titleinfo/4296175)
+- **Johann II Bernoulli (1710–1790):** Facsimiles are not yet available.
+
+**Further source (text edition):**
+
+- [Basel Edition of the Bernoulli Correspondence – Related Texts](https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts)
+
+### Examples of Existing Visualisations
+
+Examples of geographical visualisations can already be found in the following digital scholarly editions:
+
+- [Johann Conrad Fischer Edition](https://www.johannconradfischer.com/de/)
+- [Alexander von Humboldt – Digital Edition](https://edition-humboldt.de/index.xql?l=de)
+
+## [Step 1: Create and/or Analyse Data](Step_1_CreateAnalyzeData/CreateAnalyzeData.md)
+
+The first step depends on the type and state of the available source material.
+
+**Questions and tasks:**
+
+- Is a transcription already available, or does one still need to be created?
 - Have the place names already been tagged?
-- What are the registers like (do they contain the information needed for such a task)?
-- Are the data usable? 
+- What information is available in the registers? Do they contain the data required for geographical visualisation?
+- Are the existing data suitable for further processing?
 
-Required Programs and Tools:
-- Oxygen
-- Maybe Transkribus
-- Maybe Python
-- API from geonames was used for registration of places
+## [Step 2: Extract Data](Step_2_ExtractData/extractData.md)
 
+**Questions and tasks:**
 
-# [Step 2] Extract Data (Step_2_ExtractData/extractData.md)
-Required questions & steps:
-- Decide which data will ultimately be used.
-- Create the data for further processing into a list (Excel or, better yet, CSV)
-  
-Required Programs and Tools:
+- Decide which data should be included in the visualisation.
+- Extract the relevant information and prepare it for further processing in a structured format, preferably CSV rather than Excel.
+
+**Required software and tools:**
+
 - Python
 
-# Step 3 Create a Visualization
-Required questions & steps:
-- Daten in bestimmte Programme (Nodegoat) hochladen
+## Step 3: Create a Visualisation
 
-Required Programs and Tools:
+**Questions and tasks:**
+
+- Import the extracted data into a visualisation platform such as Nodegoat.
+- Configure the data model and geographical visualisation.
+- Distinguish between locations visited and locations merely mentioned in the travel diaries.
+
+**Required software and tools:**
+
 - Nodegoat
 
-Beispiel: ![ReisetagebücherPrototyp](images/2026_10_19_ScreenshotNodegoat.png)
+**Example: Prototype of the travel diary visualisation**
 
-# Step 4
-Required questions & steps:
-- Present the visualization on the website in some way.
+![Travel Diaries – Nodegoat Prototype](images/2026_10_19_ScreenshotNodegoat.png)
 
+## Step 4: Publish the Visualisation
 
+**Questions and tasks:**
+
+- Explore options for embedding or presenting the visualisation on a public website.
+- Document the workflow and make the results accessible.
+
+## Licence
+
+The source code in this repository is licensed under the [MIT License](LICENSE).
 
