@@ -36,20 +36,13 @@ The first step depends on the type and state of the available source material.
 - What information is available in the registers? Do they contain the data required for geographical visualisation?
 - Are the existing data suitable for further processing?
 
-Required Programs and Tools:
-- Oxygen
-- Maybe Transkribus
-- Maybe Python
-- API from geonames was used for registration of places
-
 
 # [Step 2 Extract Data](Step_2_ExtractData/extractData.md)
-Required questions & steps:
-- Decide which data will ultimately be used.
-- Create the data for further processing into a list (Excel or, better yet, CSV)
+
+## Questions and tasks:
+- Decide which data should be included in the visualisation.
+- Extract the relevant information and prepare it for further processing in a structured format, preferably CSV rather than Excel.
   
-Required Programs and Tools:
-- Python
 
 # Step 3 Create a Visualization
 Required questions & steps:
