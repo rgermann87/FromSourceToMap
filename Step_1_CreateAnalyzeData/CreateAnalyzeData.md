@@ -12,7 +12,7 @@ In the next substep, we will examine which data can be used for visualisation:
   - Sources, bodies of water, mountains, etc., are not relevant to our specific visualisation.
   - A distinction must be made between places that were actually visited and places that were merely mentioned in the document.
  
-# Required software and tools:
+## Required software and tools:
 - Oxygen XML Editor
 - Transkribus (if necessary)
 - Python (if necessary)
