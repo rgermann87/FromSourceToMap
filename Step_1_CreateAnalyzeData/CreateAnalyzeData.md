@@ -11,3 +11,10 @@ In the next substep, we will examine which data can be used for visualisation:
   - Not every category is relevant to our task. Mainly, data relating to municipalities and other geographical locations are useful.
   - Sources, bodies of water, mountains, etc., are not relevant to our specific visualisation.
   - A distinction must be made between places that were actually visited and places that were merely mentioned in the document.
+ 
+**Required software and tools:**
+
+- Oxygen XML Editor
+- Transkribus (if necessary)
+- Python (if necessary)
+- GeoNames API (used for identifying and referencing geographical locations)
