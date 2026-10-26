@@ -51,9 +51,6 @@ The first step depends on the type and state of the available source material.
 - Decide which data should be included in the visualisation.
 - Extract the relevant information and prepare it for further processing in a structured format, preferably CSV rather than Excel.
 
-**Required software and tools:**
-
-- Python
 
 ## Step 3: Create a Visualisation
 
