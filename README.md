@@ -1,36 +1,40 @@
-## Project Status
-# This project is currently under development.
+# Project Status
+## This project is currently under development.
 
 The repository contains work in progress, including documentation, scripts, and data processing workflows. The content is subject to changes and may not yet be complete.
 
 A public website with further documentation and results is planned.
 
 
-## Workflow Visualization of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
-# Short Description
-This is a subproject of the Basel Edition of the Bernoulli Correspondence (BEBB); in addition to the letters, it also includes other texts—among them three travel diaries by various members of the Bernoulli family.
-These reports are to be visualized on a map. As part of the DH-Lab course at Unibe (Fall 2026), a workflow is to be created and documented.
+# Workflow Visualization of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
+## Short Description
+This is a subproject of the Basel Edition of the Bernoulli Correspondence (BEBB). In addition to letters, the edition also includes other texts, among them three travel diaries written by different members of the Bernoulli family.
 
-Source:
-- Jakob I Bernoulli (1655-1683) = Reisebüchlein von Jakob I Bernoulli: https://www.e-manuscripta.ch/bau/content/titleinfo/3526103
-- Niclaus I Bernoulli (1687-1759) = Reisebüchlein von Niklaus I Bernoulli: https://www.e-manuscripta.ch/content/titleinfo/4296175
-- Johann II Bernoulli (1710-1790) = Faksimile are not available yet.
+The aim is to visualise the locations mentioned in these travel diaries on a map, distinguishing between places visited and places merely mentioned.
+
+As part of the DH Lab course at the University of Bern (Autumn Semester 2026), a workflow will be developed and documented.
+
+## Source:
+- Jakob I Bernoulli (1655-1683) = [Reisebüchlein von Jakob I Bernoulli](https://www.e-manuscripta.ch/bau/content/titleinfo/3526103)
+- Niclaus I Bernoulli (1687-1759) = [Reisebüchlein von Niklaus I Bernoulli](https://www.e-manuscripta.ch/content/titleinfo/4296175)
+- Johann II Bernoulli (1710-1790) = Faksimile are not yet available.
   
-Further Source (Textedition):
-- https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts.
+Further Source (text edition):
+- [Basel Edition of the Bernoulli Correspondence – Related Texts](https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts)
 
-Examples of visualizations are already available in the following online editions:
-- https://www.johannconradfischer.com/de/
-- https://edition-humboldt.de/index.xql?l=de
+## Examples of Existing Visualisations
+Examples of geographical visualisations can already be found in the following digital scholarly editions:
+- [Johann Conrad Fischer Edition](https://www.johannconradfischer.com/de/)
+- [Alexander von Humboldt – Digital Edition](https://edition-humboldt.de/index.xql?l=de)
 
 # [Step 1 Create and/or Analyze Data](Step_1_CreateAnalyzeData/CreateAnalyzeData.md)
-It depends on the type of text you have. 
+The first step depends on the type and state of the available source material.
 
-Required questions & steps:
-- Is it already in the form of a raw transcript, or not?
+## Questions and tasks:
+- Is a transcription already available, or does one still need to be created?
 - Have the place names already been tagged?
-- What are the registers like (do they contain the information needed for such a task)?
-- Are the data usable? 
+- What information is available in the registers? Do they contain the data required for geographical visualisation?
+- Are the existing data suitable for further processing?
 
 Required Programs and Tools:
 - Oxygen
