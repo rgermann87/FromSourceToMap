@@ -15,7 +15,7 @@ Examples of visualizations are already available in the following online edition
 - https://www.johannconradfischer.com/de/
 - https://edition-humboldt.de/index.xql?l=de
 
-# Step 1 Create and/or Analyze Data
+# [Step 1 Create and/or Analyze Data](Step_1_CreateAnalyzeData/CreateAnalyzeData.md)
 It depends on the type of text you have. 
 
 Required questions & steps:
