@@ -52,7 +52,7 @@ The first step depends on the type and state of the available source material.
 - Extract the relevant information and prepare it for further processing in a structured format, preferably CSV rather than Excel.
 
 
-## [Step 3: Create a Visualisation](Step_3_CreateVisualisation/VisualizationPlaces.md)
+## [Step 3: Create a Visualisation](Step_3_CreateVisualisation/Visualization.md)
 
 **Questions and tasks:**
 
