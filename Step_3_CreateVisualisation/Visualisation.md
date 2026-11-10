@@ -12,8 +12,8 @@ Decision to use [nodegoat](https://nodegoat.net/).
 
 Login is necessary
 
-# This Step is split up in three supsteps:
+## Step 3 is split up in three supsteps:
 
 - 3.1 [Create a model](1_CreateModel/createModelReadme.md)
-- 3.2 import the csv
-- 3.3 create the visualisation
+- 3.2 [Import the csv](2_ImportCSV/importCSV.md)
+- 3.3 [Create the visualisation](3_CreateVisualisation/createVisualisation.md)
