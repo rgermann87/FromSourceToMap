@@ -1,3 +1,3 @@
-# Step 3.2 Import CSV in Nodegoat
+# Step 3.3 Create Visualisation
 
 Explain every step
