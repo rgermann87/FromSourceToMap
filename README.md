@@ -52,7 +52,7 @@ The first step depends on the type and state of the available source material.
 - Extract the relevant information and prepare it for further processing in a structured format, preferably CSV rather than Excel.
 
 
-## Step 3: Create a Visualisation
+## [Step 3: Create a Visualisation](Step_3_CreateVisualisation/VisualizationPlaces.md)
 
 **Questions and tasks:**
 
@@ -64,16 +64,12 @@ The first step depends on the type and state of the available source material.
 
 - Nodegoat
 
+
 **Example: Prototype of the travel diary visualisation**
 
 ![Travel Diaries – Nodegoat Prototype](images/2026_10_19_ScreenshotNodegoat.png)
 
-## Step 4: Publish the Visualisation
 
-**Questions and tasks:**
-
-- Explore options for embedding or presenting the visualisation on a public website.
-- Document the workflow and make the results accessible.
 
 ## Licence
 
