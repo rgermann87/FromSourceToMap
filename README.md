@@ -70,6 +70,9 @@ The first step depends on the type and state of the available source material.
 ![Travel Diaries – Nodegoat Prototype](images/2026_10_19_ScreenshotNodegoat.png)
 
 
+## Conclusion & Future Steps
+- Some Text
+- Some Text
 
 ## Licence
 
