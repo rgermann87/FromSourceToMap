@@ -22,7 +22,7 @@ As part of the DH Lab course at the University of Bern (Autumn Semester 2026), a
 - **Niclaus I Bernoulli (1687–1759):** [Reisebüchlein von Niklaus I Bernoulli](https://www.e-manuscripta.ch/content/titleinfo/4296175)
 - **Johann II Bernoulli (1710–1790):** Facsimiles are not yet available.
 
-**Further source (text edition):**
+**Textedition of the source:**
 
 - [Basel Edition of the Bernoulli Correspondence – Related Texts](https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts)
 
