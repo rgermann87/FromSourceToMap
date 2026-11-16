@@ -1,40 +1,13 @@
-# Step 2: Extract Data
-Here, a Python script extracts all the necessary information and saves it in a CSV file.
-
-
-**Required software and tools:**
-
-- Python
-
-
-## Aufbau des Scripts
-
-
-### 1. Necessary Libraries
-Various Python libraries are required to process the XML files, extract the data, and then export it to CSV.
-
-<details>
-<summary>Python code (lines 1–7)</summary>
-
-```python
 import xml.etree.ElementTree as ET
 import os
 import argparse
 import re
 from pathlib import Path
 import csv
+import json
+import math
 from datetime import datetime
-```
 
-</details>
-
-### 2. Determine the Entity (Special Cases)
-The TEI XML files contain project-specific entities that cannot be easily processed by the XML parser being used. Before the XML file is read, these entities are replaced with appropriate characters or character strings. This step doesn't have to be taken in every project, but it was necessary in this case.
-
-<details>
-<summary>Python code (lines 9–35)</summary>
-
-```python
 def fix_entities(text):
     replacements = {
         "&etlig;": "&amp;", "&mm;": "mm", "&ndot;": "", "&j;": "j", "&ae;": "ae",
@@ -54,29 +27,15 @@ def fix_entities(text):
         "&mn;": "mn", "&prae;": "prae", "&Ahat;": "Â", "&qua;": "qua", "&igrav;": "ì",
         "&er;": "er", "&u;": "u", "&U;": "U", "&ber;": "ber",
         "&daß;": "dass", "&Eacut;": "É",
+
+        
     }
-
+    # Exakte Namen einschliesslich Semikolon; keine Teilersetzungen.
+    # XML-Standardentitaeten wie &amp; und &quot; verarbeitet der Parser.
     pattern = re.compile(r'&[^\s&;<>]+;')
-    text = pattern.sub(
-        lambda match: replacements.get(
-            match.group(0), match.group(0)
-        ),
-        text
-    )
+    text = pattern.sub(lambda match: replacements.get(match.group(0), match.group(0)), text)
     return text
-```
 
-</details>
-
-
-### 3. Extract coordinates
-The geographic coordinates are retrieved from the location register. The corresponding register file is identified using the respective key. The longitude and latitude values contained therein are then retrieved.
-
-If no register file or coordinates are available, the corresponding fields remain blank.
-
-<details><summary>Python code (lines 37–50)</summary>
-
-```python
 def get_geo_coords(place_key, register_dir):
     if not place_key: return None, None
     reg_file = os.path.join(register_dir, f"{place_key}.xml")
@@ -91,35 +50,26 @@ def get_geo_coords(place_key, register_dir):
                 lon.text.strip() if lon is not None else None)
     except:
         return None, None
-```
 
-</details>
-
-### 4. Extract location and date information
-Location data is extracted from the TEI XML files. All elements of the type `<rs type="place">` are taken into account.
-
-The following information is recorded for each location:
-
-- Date: The most recent date (`<date>`) appearing in the XML document is used.
-- Location: The place name specified in the text.
-- Key: The key that refers to the corresponding index entry.
-- Relation: Distinction between an actual stay and a mere mention.
-- Station: If the `n` attribute is present, its value is used as the station number.
-- Latitude and Longitude: The geographic coordinates from the location registry.
-
-Where possible, the date is converted from the YYYY-MM-DD format to DD-MM-YYYY.
-
-The extracted information is saved in a list for subsequent CSV export.
-
-
-<details><summary>Python code (lines 52–97)</summary>
-
-```python
 def extract_data(xml_file, register_dir):
     if not os.path.exists(xml_file): return []
     with open(xml_file, 'r', encoding='utf-8') as f:
         content = fix_entities(f.read())
     root = ET.fromstring(content)
+    ns = {'tei': 'http://www.tei-c.org/ns/1.0'}
+    authors = root.findall(
+        './tei:teiHeader/tei:fileDesc/tei:titleStmt/tei:author/tei:persName', ns
+    )
+    person_ids = {author.get('key', '').strip() for author in authors}
+    if not authors or '' in person_ids:
+        raise ValueError('Person_ID fehlt: Im TEI-Header muss author/persName ein nicht leeres key-Attribut besitzen.')
+    if len(person_ids) != 1:
+        raise ValueError('Mehrere Autorenkennungen im TEI-Header gefunden. Die reisende Person ist nicht eindeutig.')
+    person_id = next(iter(person_ids))
+    # Ein XML-Dokument bildet eine Reise. Der Name ist unabhaengig vom CSV-Ausgabenamen.
+    travel_id = Path(xml_file).stem
+    place_number = 0
+    seen_record_ids = set()
     results = []
     current_date = ""
     for elem in root.iter():
@@ -128,6 +78,17 @@ def extract_data(xml_file, register_dir):
             date_val = elem.get('when')
             current_date = date_val if date_val else "".join(elem.itertext()).strip()
         if tag == "rs" and elem.get('type') == 'place':
+            # Position aller Ortsnennungen, auch der nicht exportierten.
+            # Einfuegungen verschieben diese Nummer. xml:id bleibt dagegen stabil.
+            place_number += 1
+            xml_id = elem.get('{http://www.w3.org/XML/1998/namespace}id', '').strip()
+            if xml_id:
+                record_id = f'{travel_id}__xmlid_{xml_id}'
+            else:
+                record_id = f'{travel_id}__beleg_{place_number:06d}'
+            if record_id in seen_record_ids:
+                raise ValueError(f'Doppelte Beleg_ID: {record_id}')
+            seen_record_ids.add(record_id)
             place_name = "".join(elem.itertext()).strip()
             place_key = elem.get('key', '')
 
@@ -153,6 +114,9 @@ def extract_data(xml_file, register_dir):
 
                 results.append({
                     "Datum": formatted_date,
+                    "Person_ID": person_id,
+                    "Beleg_ID": record_id,
+                    "Reise_ID": travel_id,
                     "Ortschaft": str(place_name),
                     "Key": str(place_key),
                     "Relation": relation,
@@ -161,21 +125,8 @@ def extract_data(xml_file, register_dir):
                     "Longitude": str(lon).replace(",", ".") if lon else ""
                 })
     return results
-```
-
-</details>
 
 
-### 5. Define Default Paths
-The `default_paths()` function sets the default directories for input data, the location register, and the CSV output files.
-
-The paths are relative to the location of the Python script. This makes the execution independent of the current working directory.
-
-However, it is assumed that the corresponding directory structure exists.
-
-<details><summary>Python code (100-125)</summary>
-
-```python
 def default_paths(script_path=None):
     """Vorschlaege relativ zum Skript, unabhaengig vom Arbeitsverzeichnis."""
     script_path = Path(script_path or __file__).resolve()
@@ -202,17 +153,8 @@ def csv_filename(name, default):
     if not name.lower().endswith('.csv'):
         name += '.csv'
     return name
-```
 
-</details>
 
-### 6. Selecting Files via the Console
-
-It's not absolutely necessary, but it might make the task easier to simply enter it in the console window rather than in the code.
-
-<details><summary>Python code (128-152)</summary>
-
-```python
 def choose_console(xml_dir, register_default, output_dir):
     print('XML-Export: XML-Datei und CSV-Dateiname angeben.')
 
@@ -240,15 +182,6 @@ def choose_console(xml_dir, register_default, output_dir):
     return xml_file, register_dir, output_file
 
 
-```
-
-</details>
-
-### 7. File selection via the graphical user interface
-
-<details><summary>Python code (155-185)</summary>
-
-```python
 def choose_gui(root, xml_dir, register_default, output_dir):
     from tkinter import filedialog
 
@@ -275,35 +208,26 @@ def choose_gui(root, xml_dir, register_default, output_dir):
     name = csv_filename(name, f'{xml_file.stem}_Nodegoat.csv')
     output_file = Path(output_dir) / name
     if output_file.exists() and not messagebox.askyesno(
-        'CSV ueberschreiben?', f'{output_file} existiert bereits. Ueberschreiben?',
+        'Exportdateien ueberschreiben?', f'{output_file} existiert. Ueberschreiben?',
         parent=root, default='no',
     ):
         return None
     return xml_file, Path(register_dir), output_file
 
 
-```
-
-</details>
-
-
-
-
-### 8. Create a CSV file
-The order in which the data should appear in the CSV file.
-
-<details><summary>Python code (188-201)</summary>
-
-```python
 def export_csv(xml_file, register_dir, output_file):
     data = extract_data(xml_file, register_dir)
     if not data:
         raise ValueError('Keine Ortsbelege mit Datum gefunden. Keine CSV geschrieben.')
+    data = add_routes(data)
     output_file = Path(output_file)
     if output_file.resolve() == Path(xml_file).resolve():
         raise ValueError('Die Ausgabedatei darf nicht die Eingabedatei sein.')
     output_file.parent.mkdir(parents=True, exist_ok=True)
-    columns = ['Datum', 'Ortschaft', 'Key', 'Relation', 'Station', 'Latitude', 'Longitude']
+    columns = ['Datum', 'Ortschaft', 'Key', 'Relation', 'Station', 'Latitude', 'Longitude',
+               'Person_ID', 'Beleg_ID', 'Reise_ID', 'Punkt_Datum', 'Punkt_Latitude', 'Punkt_Longitude',
+               'Verlauf_Name', 'Abschnitt_ID', 'Reihenfolge', 'von_Beleg', 'nach_Beleg',
+               'Datum_Start', 'Datum_Ende', 'Geometrie', 'Verlauf_Hinweis']
     with output_file.open('w', encoding='utf-8-sig', newline='') as handle:
         writer = csv.DictWriter(handle, fieldnames=columns, delimiter=';', quoting=csv.QUOTE_ALL)
         writer.writeheader()
@@ -311,15 +235,76 @@ def export_csv(xml_file, register_dir, output_file):
     return len(data)
 
 
-```
+def add_routes(rows):
+    """Eine Zeile je Ortsbeleg, optionale Route ab dieser Station."""
+    route_columns = ['Verlauf_Name', 'Abschnitt_ID', 'Reihenfolge', 'von_Beleg',
+                     'nach_Beleg', 'Datum_Start', 'Datum_Ende', 'Geometrie', 'Verlauf_Hinweis']
+    groups = {}
+    ids = [row['Beleg_ID'] for row in rows]
+    if len(ids) != len(set(ids)) or any(not value.strip() for value in ids):
+        raise ValueError('Beleg_ID muss eindeutig und nicht leer sein.')
+    for row in rows:
+        row.update(dict.fromkeys(route_columns, ''))
+        # Nur Erwaehnungen erhalten Punktdaten fuer das Unterobjekt Verortung.
+        # Die originalen Datum/Latitude/Longitude-Spalten bleiben vollstaendig.
+        is_mention = row['Relation'] == 'Erwähnung'
+        row['Punkt_Datum'] = row['Datum'] if is_mention else ''
+        row['Punkt_Latitude'] = row['Latitude'] if is_mention else ''
+        row['Punkt_Longitude'] = row['Longitude'] if is_mention else ''
+        if row['Relation'] == 'Aufenthalt':
+            groups.setdefault((row['Person_ID'], row['Reise_ID']), []).append(row)
 
-</details>
+    def coordinates(row):
+        try:
+            lon = float(row['Longitude'].replace(',', '.'))
+            lat = float(row['Latitude'].replace(',', '.'))
+        except ValueError:
+            return None
+        if math.isfinite(lon) and math.isfinite(lat) and -180 <= lon <= 180 and -90 <= lat <= 90:
+            return [lon, lat]
+        return None
 
-### 9. Main Function and Program Flow
+    def full_date(value):
+        for format_string in ('%d-%m-%Y', '%Y-%m-%d'):
+            try:
+                return datetime.strptime(value, format_string)
+            except ValueError:
+                continue
+        return None
 
-<details><summary>Python code (204-250)</summary>
+    # CSV-Reihenfolge entspricht dem XML, auch fuer mehrere Stationen am selben Tag.
+    for visits in groups.values():
+        if visits:
+            visits[-1]['Verlauf_Hinweis'] = 'Letzter Aufenthalt dieser Reise'
+        for order, (first_row, last_row) in enumerate(zip(visits, visits[1:]), 1):
+            first, last = coordinates(first_row), coordinates(last_row)
+            start_date = full_date(first_row['Datum'])
+            end_date = full_date(last_row['Datum'])
+            reason = ''
+            if first is None or last is None:
+                reason = 'Koordinaten fehlen oder sind ungueltig'
+            elif first == last:
+                reason = 'Identische Koordinaten'
+            elif start_date is None or end_date is None:
+                reason = 'Datum nicht tagesgenau interpretierbar'
+            elif end_date < start_date:
+                reason = 'Datum rueckwaerts'
+            if reason:
+                first_row['Verlauf_Hinweis'] = reason
+                continue
+            first_row.update({
+                'Verlauf_Name': f"{first_row['Ortschaft']} -> {last_row['Ortschaft']}",
+                'Abschnitt_ID': f"{first_row['Beleg_ID']}__nach__{last_row['Beleg_ID']}",
+                'Reihenfolge': order,
+                'von_Beleg': first_row['Beleg_ID'],
+                'nach_Beleg': last_row['Beleg_ID'],
+                'Datum_Start': start_date.strftime('%d-%m-%Y'),
+                'Datum_Ende': end_date.strftime('%d-%m-%Y'),
+                'Geometrie': json.dumps({'type': 'LineString', 'coordinates': [first, last]}, separators=(',', ':')),
+            })
+    return rows
 
-```python
+
 def main():
     parser = argparse.ArgumentParser(description='Ortsbelege aus einer Tagebuch-XML als CSV exportieren.')
     parser.add_argument('--console', action='store_true', help='Pfade in der Konsole statt in Fenstern auswaehlen')
@@ -345,7 +330,7 @@ def main():
             print('Export abgebrochen. Keine CSV geschrieben.')
             return 0
         count = export_csv(*selection)
-        message = f'Datei erstellt: {selection[2]}\nAnzahl exportierter Datensaetze: {count}'
+        message = f'CSV erstellt: {selection[2]}\nAnzahl Ortsbelege: {count}\nPunkt- und Routendaten sind in dieser Datei enthalten.'
         print(message)
         if root is not None:
             from tkinter import messagebox
@@ -367,9 +352,4 @@ def main():
 
 if __name__ == '__main__':
     raise SystemExit(main())
-
-
-```
-
-</details>
 

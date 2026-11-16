@@ -33,7 +33,7 @@ Examples of geographical visualisations can already be found in the following di
 - [Johann Conrad Fischer Edition](https://www.johannconradfischer.com/de/)
 - [Alexander von Humboldt – Digital Edition](https://edition-humboldt.de/index.xql?l=de)
 
-## [Step 1: Create and/or Analyse Data](Step_1_CreateAnalyzeData/CreateAnalyzeData.md)
+## [Step 1: Create and/or Analyse Data](A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md)
 
 The first step depends on the type and state of the available source material.
 
@@ -44,7 +44,7 @@ The first step depends on the type and state of the available source material.
 - What information is available in the registers? Do they contain the data required for geographical visualisation?
 - Are the existing data suitable for further processing?
 
-## [Step 2: Extract Data](Step_2_ExtractData/extractData.md)
+## [Step 2: Extract Data](A2_Step_2_ExtractData/README_extractData.md)
 
 **Questions and tasks:**
 
@@ -52,7 +52,7 @@ The first step depends on the type and state of the available source material.
 - Extract the relevant information and prepare it for further processing in a structured format, preferably CSV rather than Excel.
 
 
-## [Step 3: Create a Visualisation](Step_3_CreateVisualisation/Visualisation.md)
+## [Step 3: Create a Visualisation](A3_Step_3_CreateVisualisation/README_Visualisation.md)
 
 **Questions and tasks:**
 
