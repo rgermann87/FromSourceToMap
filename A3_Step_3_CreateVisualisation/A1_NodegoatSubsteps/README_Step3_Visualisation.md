@@ -8,7 +8,7 @@ This example displays points for both visited and mentioned places and lines bet
 
 Under **Data → Person**, display the travellers you want to include; in the example, both Bernoulli travellers. Check active filters so that no intended person is excluded.
 
-> [Image placeholder: selecting travellers under Data → Person.]
+![Step17](/B1_images/Step17_Nodegoat_Visualisation1.png)
 
 Click the **gear icon beside the visualisation icons** to open **Visualisation Settings**.
 
@@ -23,7 +23,9 @@ In the same Ortsbeleg branch, enable both sub-objects:
 
 Leave **Object Only**, **Collapse**, and **Filter** disabled. Remove any earlier **Relation = Erwähnung** filter from the Person/Ortsbeleg path so that visit records and their routes are included as well.
 
-> [Image placeholder: scope linking Person to Ortsbeleg and enabling both sub-objects.]
+![Step18](/B1_images/Step18_Nodegoat_Visualisation2.png)
+
+> Bild noch neu machen, ist noch aktiv
 
 The CSV provides point data through **Verortung** and route geometry through **Verlauf**. Mentions have points only; suitable visits may have both a point and an outgoing line. Click **Apply Settings**.
 
@@ -41,7 +43,7 @@ Under **Visual Settings → Geographical**, use these settings:
 
 Adjust point sizes and route widths to suit your map.
 
-> [Image placeholder: geographical settings for dots, geometries, and lines.]
+![Step19](/B1_images/Step19_Nodegoat_Visualisation2.png)
 
 ## 4. Set colours using conditions
 
@@ -51,11 +53,11 @@ Under **Data → Ortsbeleg → Conditions**, use **Geometry Stroke Colour** for 
 
 Then open the rule's filter settings.
 
-> [Image placeholder: creating colour conditions for place references.]
+![Step20](/B1_images/Step20_Nodegoat_Visualisation3.png)
 
 Each rule must filter by the relevant **Person**. For mention points, also use **Relation = Erwähnung**. For visits and their outgoing routes, use **Relation = Aufenthalt**. Since this workflow includes visit points, apply a point highlight colour to the visit rule as well if you want them coloured by person.
 
-> [Image placeholder: condition filters for Person and Relation.]
+![Step21](/B1_images/Step21_Nodegoat_Visualisation3.png)
 
 ## 5. Save the settings and open the map
 
@@ -68,6 +70,6 @@ Replace these example names with names appropriate to your project.
 
 Click **Apply Settings**, then open the geographical visualisation with the **globe icon**.
 
-> [Image placeholder: opening the geographical visualisation.]
+> [Image placeholder: opening the geographical visualisation.] Bild wird erst am Ende eingeführt....
 
 Check that both visited and mentioned places appear as points, that routes connect only visits, and that colours identify the intended travellers. The route lines directly connect recorded stations; they do not show reconstructed historical roads.
