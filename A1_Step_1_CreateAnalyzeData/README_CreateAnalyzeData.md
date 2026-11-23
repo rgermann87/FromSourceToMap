@@ -26,14 +26,14 @@ In the next substep, we will examine which data can be used for which kind of vi
 Examples:
 
 Jacob I Bernoulli, Reisebüchlein at 14 march 1680:
-![Bsp. Fauxbourg](/B1_images/A2_ExampleFauxbourg.png)
-"...von Orleans verreißt durch die fauxbourg, so fast 1 stund lang"
+![Bsp. Fauxbourg](/B1_images/A2_ExampleFauxbourg.png)  
+"*...von Orleans verreißt durch die fauxbourg, so fast 1 stund lang*"
 
 
 
 Nicolaus I Bernoulli, Reisebüchlein at 28 august 1705:
-![Bsp. Gaststätte](/B1_images/A1_ExampleWappenJerusalem.png)
-"...logiret in t'Wapen van Jerusalem" 
+![Bsp. Gaststätte](/B1_images/A1_ExampleWappenJerusalem.png)  
+"*...logiret in t'Wapen van Jerusalem*" 
 
 
 
@@ -64,13 +64,13 @@ It quickly becomes clear that not every category seems suitable for our task—o
 Even if the coordinates seem suitable for a category such as “Municipality,” there is a difference between whether the locality was actually visited or merely mentioned in the document.
 
 Jacob I Bernoulli, Reisebüchlein at 24 September 1683:
-![Bsp. Rigi](/B1_images/A3_ExampleRigi.png)
-"Wir haben einen man gedingt, der uns folgenden tags solte auf den Riginberg führen, haben es aber wegen eingefallenen Nebels underwegen gelassen. "
+![Bsp. Rigi](/B1_images/A3_ExampleRigi.png)  
+"*Wir haben einen man gedingt, der uns folgenden tags solte auf den Riginberg führen, haben es aber wegen eingefallenen Nebels underwegen gelassen.*"
 
 
 Nicolaus I Bernoulli, Reisebüchlein at 7 June 1712:
-![Bsp. Rigi](/B1_images/A4_ExamplePass.png)
-"Den 7.ten Dachsland, hier haben wir uns über 8 stund auffgehalten, weil mann die päss nach Etlingen zu dem Keyserlichen General schicken müssen, Schreck, Germersheim, übernacht."
+![Bsp. Rigi](/B1_images/A4_ExamplePass.png)  
+"*Den 7.ten Dachsland, hier haben wir uns über 8 stund auffgehalten, weil mann die päss nach Etlingen zu dem Keyserlichen General schicken müssen, Schreck, Germersheim, übernacht.*"
 
 
 
