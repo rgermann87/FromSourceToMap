@@ -4,13 +4,12 @@
 **Required software and tools:**
 
 - Oxygen or other XML Editor
-- GeoNames API and Google Maps (used for identifying and referencing geographical locations)
 - If necessary (Transkribus, Python and LLM for NER (if necessary)
 
 ### Sources
-In our example, we already have a transcription, or rather a prototype of the edition. In two of the documents:
-- Places are already tagged.
-- References have already been created in a register. (If necessary, I will add an extra step to explain this process, as the GeoNames API was used for this task.)
+In our example, we already have a transcription, or rather a prototype of the edition. In two of the documents. [Description of the documents in Frontpage](README.md).
+
+The places in the files must be tagged and be referenced correctly. If a place in the files doesn't exist as register, so must be created a [new place register entry](A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/README_CreatePlaceRegister.md).
 
 
 ### Places
@@ -76,6 +75,7 @@ Nicolaus I Bernoulli, Reisebüchlein at 7 June 1712:
 
 For this reasons a distinction must be made between places that were actually visited and places that were merely mentioned in the document.
 - Solution was to get an additional attribut for visited places
+- Numbers of n
 
   
 
