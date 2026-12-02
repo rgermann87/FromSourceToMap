@@ -1,0 +1,6 @@
+---
+title: "1a. Create a place register"
+readme-source: "README_CreatePlaceRegister.md"
+---
+
+{{< include README_CreatePlaceRegister.md >}}

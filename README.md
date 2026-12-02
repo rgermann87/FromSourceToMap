@@ -67,7 +67,7 @@ The first step depends on the type and state of the available source material.
 
 **Example: Prototype of the travel diary visualisation**
 
-![Travel Diaries – Nodegoat Prototype](B1_images/2026_10_19_ScreenshotNodegoat.png)
+![Travel Diaries – Nodegoat Prototype](B1_images/Step23_Nodegoat_Visualisation5.png)
 
 
 ## Conclusion & Future Steps

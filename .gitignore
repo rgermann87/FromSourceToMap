@@ -1,0 +1,7 @@
+# Generated Quarto output and local preview configuration
+.quarto/
+_site/
+.website-local/
+
+/.quarto/
+**/*.quarto_ipynb

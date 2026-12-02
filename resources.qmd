@@ -1,0 +1,23 @@
+---
+title: "Resources"
+---
+
+## Example scripts
+
+These scripts accompany the guide. Check the project-specific settings described in the relevant instructions before running them.
+
+| Script | Instructions |
+|---|---|
+| [Create place-register entries](A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/1_Aufnahme_Orte_versionDataWIP_1.0.py) | [Place-register guide](A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/index.qmd) |
+| [Extract place references and routes](A2_Step_2_ExtractData/XML_Datenherausziehen.py) | [Data extraction guide](A2_Step_2_ExtractData/index.qmd) |
+
+## Project and sources
+
+- [About the project and its historical sources](project.qmd)
+- [Basel Edition of the Bernoulli Correspondence](https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts)
+- [Project repository on GitHub](https://github.com/rgermann87/VisualizationPlaces)
+- [Nodegoat](https://nodegoat.net/)
+
+## Licence
+
+The source code in this repository is licensed under the [MIT License](LICENSE).

@@ -1,0 +1,6 @@
+---
+title: "3.3 Configure the map"
+readme-source: "README_Step3_Visualisation.md"
+---
+
+{{< include README_Step3_Visualisation.md >}}

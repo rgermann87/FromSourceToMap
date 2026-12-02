@@ -1,0 +1,6 @@
+---
+title: "3.1 Create the data model"
+readme-source: "README_Step1_Model.md"
+---
+
+{{< include README_Step1_Model.md >}}

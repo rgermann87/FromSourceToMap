@@ -1,0 +1,6 @@
+---
+title: "3.2 Import the CSV"
+readme-source: "README_Step2_CSVimport.md"
+---
+
+{{< include README_Step2_CSVimport.md >}}

@@ -1,0 +1,99 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - project.qmd
+    - resources.qmd
+    - A1_Step_1_CreateAnalyzeData/index.qmd
+    - A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/index.qmd
+    - A2_Step_2_ExtractData/index.qmd
+    - A3_Step_3_CreateVisualisation/index.qmd
+    - A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/model.qmd
+    - A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/csv-import.qmd
+    - A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/visualisation.qmd
+  resources:
+    - B1_images/
+    - A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/1_Aufnahme_Orte_versionDataWIP_1.0.py
+    - A2_Step_2_ExtractData/XML_Datenherausziehen.py
+    - LICENSE
+
+website:
+  title: "Visualising Places"
+  description: "A practical guide to mapping places from the Bernoulli travel diaries."
+  page-navigation: true
+  back-to-top-navigation: true
+  bread-crumbs: true
+  search:
+    location: navbar
+    type: overlay
+  navbar:
+    background: "#173e49"
+    foreground: "#ffffff"
+    pinned: true
+    left:
+      - text: "The guide"
+        href: A1_Step_1_CreateAnalyzeData/index.qmd
+      - text: "About the project"
+        href: project.qmd
+      - text: "Resources"
+        href: resources.qmd
+    right:
+      - icon: github
+        href: https://github.com/rgermann87/VisualizationPlaces
+        aria-label: "Project repository on GitHub"
+  sidebar:
+    title: "Workflow guide"
+    style: docked
+    background: "#f5f7f8"
+    collapse-level: 2
+    contents:
+      - text: "Welcome"
+        href: index.qmd
+      - text: "About the project"
+        href: project.qmd
+      - section: "1. Prepare the data"
+        href: A1_Step_1_CreateAnalyzeData/index.qmd
+        contents:
+          - text: "Create a place register"
+            href: A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/index.qmd
+      - text: "2. Extract the data"
+        href: A2_Step_2_ExtractData/index.qmd
+      - section: "3. Create a visualisation"
+        href: A3_Step_3_CreateVisualisation/index.qmd
+        contents:
+          - text: "3.1 Data model"
+            href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/model.qmd
+          - text: "3.2 CSV import"
+            href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/csv-import.qmd
+          - text: "3.3 Map settings"
+            href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/visualisation.qmd
+      - text: "Resources"
+        href: resources.qmd
+  page-footer:
+    left: "Visualising Places · Bernoulli travel diaries"
+    right:
+      - text: "Source code on GitHub"
+        href: https://github.com/rgermann87/VisualizationPlaces
+
+format:
+  html:
+    theme:
+      - default
+      - website/styles.scss
+    lang: en
+    toc: true
+    toc-title: "On this page"
+    toc-depth: 2
+    code-copy: true
+    code-overflow: scroll
+    highlight-style: github
+    smooth-scroll: true
+    link-external-newwindow: true
+    anchor-sections: true
+
+filters:
+  - website/readme-links.lua
+
+execute:
+  eval: false
