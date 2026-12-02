@@ -1,6 +1,8 @@
 # Step 2: Extract Data
 
-This guide uses the BEBB travel diaries as an example of extracting place references from TEI XML and preparing them for visualisation in Nodegoat. The Python script produces one CSV per traveller's diary, containing place references and associated route data.
+This guide uses the BEBB travel diaries as an example of extracting place references from TEI XML and preparing them for visualisation in Nodegoat. Each run processes one selected XML file as one journey by a single traveller and produces one combined CSV containing place references and associated route data.
+
+Before starting, complete [Step 1: Create and/or Analyse Data](../A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md) and, where necessary, [create missing place-register entries](../A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/README_CreatePlaceRegister.md). The script expects a UTF-8 diary XML file and a directory of place-register XML files.
 
 **Required software:** Python 3. The script uses Python's standard library; no third-party packages are required. The graphical interface also requires Tkinter. If it is unavailable, use `--console`.
 
@@ -13,14 +15,15 @@ The XML structure, entity replacements, directory layout, identifiers, and Nodeg
 - Check whether the `n` attribute actually identifies a visit in your source. This is a project convention, not a general TEI rule.
 - Adjust the Nodegoat model and import mappings to your project.
 
-The code excerpts retain the original script's German column names, values, comments, and interface messages so that they match [XML_Datenherausziehen.py](XML_Datenherausziehen.py). For example, `Aufenthalt` means a visit or stay, and `Erwähnung` means a mention. Renaming these values requires corresponding changes to the extraction logic, route logic, and import mappings.
+The code excerpts retain the original script's German column names, values, comments, and interface messages so that they match [XML_Datenherausziehen.py](XML_Datenherausziehen.py). For example, `Aufenthalt` means a visit or stay, and `Erwähnung` means a mention. Renaming these values requires corresponding changes to the extraction logic, route logic, and import mappings. Run the linked script as a whole; the excerpts explain its parts and depend on the other functions and imports.
 
 ## Running the script and using the output
 
 1. Adapt the default paths described in section 5.
 2. Open a terminal in the directory containing the script and run `python XML_Datenherausziehen.py`. Add `--console` to enter the XML path and CSV filename in the terminal instead of using dialogue windows.
-3. Select the diary XML and enter a CSV filename. The example saves the file in `Reisetagebuch/CSV_Reisetagebücher`; the register and output directories are resolved relative to the script.
-4. Upload this single CSV to Nodegoat and import it using a template targeting **Ortsbeleg** (place reference) in the example model.
+3. Select the diary XML and enter a CSV filename without a directory path. Press Enter in the console, or accept the suggested name in the dialogue, to use `<XML filename without extension>_Nodegoat.csv`. The output directory comes from `default_paths()`; the original configuration uses `Reisetagebuch/CSV_Reisetagebücher` under its calculated repository directory.
+4. Check the output path and exported record count in the completion message, then review the CSV as described at the end of this guide. Repeat for each diary XML file.
+5. Create the [Nodegoat model](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md), then follow the [CSV import guide](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md) to import the file into **Ortsbeleg** (place reference).
 
 Each CSV row represents one occurrence of a place in the diary. Where a visit meets the route requirements, the same row also contains a line to the next visit. Mentions leave all fields for the optional **Verlauf** (route) sub-object empty. To display both visited and mentioned places, map `Datum`, `Latitude`, and `Longitude` to **Verortung** (location). Map the route fields to **Verlauf**. The additional `Punkt_Datum`, `Punkt_Latitude`, and `Punkt_Longitude` columns contain mentions only and are omitted from this import template.
 
@@ -78,15 +81,13 @@ def fix_entities(text):
         "&mn;": "mn", "&prae;": "prae", "&Ahat;": "Â", "&qua;": "qua", "&igrav;": "ì",
         "&er;": "er", "&u;": "u", "&U;": "U", "&ber;": "ber",
         "&daß;": "dass", "&Eacut;": "É",
-    }
 
+
+    }
+    # Exakte Namen einschliesslich Semikolon; keine Teilersetzungen.
+    # XML-Standardentitaeten wie &amp; und &quot; verarbeitet der Parser.
     pattern = re.compile(r'&[^\s&;<>]+;')
-    text = pattern.sub(
-        lambda match: replacements.get(
-            match.group(0), match.group(0)
-        ),
-        text
-    )
+    text = pattern.sub(lambda match: replacements.get(match.group(0), match.group(0)), text)
     return text
 ```
 
@@ -96,9 +97,9 @@ def fix_entities(text):
 
 The script reads geographic coordinates from the place register. Each place key identifies a register file named `<key>.xml`. The function retrieves latitude and longitude from TEI `geo` elements with the example-specific `decls` values `lat_wgs84_dd` and `lon_wgs84_dd`.
 
-If the register file or coordinates are unavailable, the corresponding fields remain blank. This function also returns empty coordinates if parsing fails.
+If the place key or register file is missing, the reference can still be exported when it has a date, but its coordinate fields remain blank. Missing coordinate elements also leave empty fields. If the register XML cannot be read or a coordinate element has no text, this function returns no coordinates for the reference. It does not report individual register errors, so an export that completes successfully can still contain missing coordinates.
 
-For another project, adapt the register filename convention and XML queries. Coordinates are expected in WGS84 decimal degrees.
+For another project, adapt the register filename convention and XML queries. Coordinates are expected in WGS84 decimal degrees. This step reads existing register entries; it does not contact GeoNames or look up coordinates online. No register category, such as `Gemeinde`, is used to filter the references.
 
 <details>
 <summary>Python code</summary>
@@ -114,7 +115,7 @@ def get_geo_coords(place_key, register_dir):
         ns = {'tei': 'http://www.tei-c.org/ns/1.0'}
         lon = reg_root.find(".//tei:geo[@decls='lon_wgs84_dd']", ns)
         lat = reg_root.find(".//tei:geo[@decls='lat_wgs84_dd']", ns)
-        return (lat.text.strip() if lat is not None else None, 
+        return (lat.text.strip() if lat is not None else None,
                 lon.text.strip() if lon is not None else None)
     except:
         return None, None
@@ -129,7 +130,7 @@ The script processes all `<rs type="place">` elements in the TEI XML. It records
 - `Datum` (date): the last `<date>` encountered before the place reference during processing. The `when` attribute is used if available; otherwise the date element's text is used. References without a preceding date value are omitted.
 - `Ortschaft` (place name): the name as it appears in the text.
 - `Key`: the key pointing to the place-register entry.
-- `Relation`: a non-empty `n` attribute produces `Aufenthalt` (visit); otherwise the value is `Erwähnung` (mention). This follows the example XML's annotation convention.
+- `Relation`: a non-empty `n` attribute produces `Aufenthalt` (visit); otherwise the value is `Erwähnung` (mention). This follows the example XML's annotation convention. Any non-empty value, including `n="0"`, counts as a visit; the script does not infer visits from the surrounding text.
 - `Station` (station): the value of the `n` attribute, if present.
 - `Latitude` and `Longitude`: coordinates from the place register.
 - `Person_ID`: the `key` attribute of `teiHeader/fileDesc/titleStmt/author/persName`, repeated in each exported row.
@@ -140,7 +141,7 @@ The script processes all `<rs type="place">` elements in the TEI XML. It records
 
 `Person_ID` is read from the header's author metadata using the TEI namespace `http://www.tei-c.org/ns/1.0`. In the example data, Jakob's ID is `pers_DE-588-118509950` and Niclaus's is `pers_DE-588-119166895`. These are examples, not values to copy into your own data. Export stops with an error if an author key is missing or different author identifiers occur. The example assumes that this author is the traveller; adapt this logic if your metadata distinguishes authors from travellers.
 
-Each XML file is treated as one journey. For example, Jakob's file produces `Reise_ID` = `S_Reisebuechlein_1676_991170522084805501`. The chosen CSV output filename does not affect this ID.
+Each XML file is treated as one journey. For example, Jakob's file produces `Reise_ID` = `S_Reisebuechlein_1676_991170522084805501`. The chosen CSV output filename does not affect this ID. If one file contains several journeys that must be kept separate, split the input or adapt the grouping logic before using the example workflow.
 
 `Beleg_ID` is constructed as follows:
 
@@ -155,7 +156,9 @@ The position number counts all `<rs type="place">` elements in document order, i
 
 Where possible, dates are converted from `YYYY-MM-DD` to `DD-MM-YYYY`. Other date strings are retained. The extracted records are stored in a list for CSV export.
 
-For other XML structures, adapt the element and attribute queries. Also check date scope: this example carries the last encountered date forward rather than determining a date from the enclosing diary entry.
+For other XML structures, adapt the element and attribute queries. Also check date scope: this example traverses the whole XML document and carries the last encountered date forward rather than determining a date from the enclosing diary entry. Dates in metadata or notes can therefore affect subsequent references. It reads `when` or the date element's text; it does not interpret date ranges from attributes such as `notBefore` and `notAfter`.
+
+All dated place references are retained, including mentions and references without usable coordinates. References with an empty current date are omitted entirely. The CSV row count may therefore differ from the total number of place references recorded in Step 1.
 
 <details>
 <summary>Python code</summary>
@@ -211,7 +214,7 @@ def extract_data(xml_file, register_dir):
                 relation = "Erwähnung"
 
             lat, lon = get_geo_coords(place_key, register_dir)
-            
+
             if current_date:
                 # Datum umformatieren: YYYY-MM-DD -> DD-MM-YYYY
                 formatted_date = current_date
@@ -243,15 +246,17 @@ def extract_data(xml_file, register_dir):
 
 `default_paths()` defines directories for input XML, the place register, and CSV output. Paths are resolved relative to the Python script, so they do not depend on the terminal's working directory.
 
-**These paths must be adapted to your folder structure.** The code below retains the original project's layout:
+**These paths must be adapted to your folder structure.** The code below shows the script's original defaults, which do not currently resolve to the `VisualizationPlaces` root in this tutorial's layout:
 
-- `script_path.parents[2]` selects the script's third ancestor directory as the repository root. Check this level carefully: moving the script changes which directory it selects. In this tutorial's `A2_Step_2_ExtractData` folder, the `VisualizationPlaces` root would instead be `script_path.parents[1]`.
-- `repository.parent / 'BEBB_Data_WIP' / 'data'` assumes a sibling data repository named `BEBB_Data_WIP`.
+- `script_path.parents[2]` selects the script's third ancestor directory and assigns it to `repository`. In the current `A2_Step_2_ExtractData` layout, this is the directory containing `VisualizationPlaces`, rather than `VisualizationPlaces` itself. The tutorial repository root is `script_path.parents[1]`.
+- `repository.parent / 'BEBB_Data_WIP' / 'data'` looks for a data repository beside the calculated `repository` directory. With the current defaults, this is one directory higher than a sibling of `VisualizationPlaces`.
 - `edited_texts/related_texts` is the suggested initial XML selection directory.
 - `register/places` contains the place-register XML files.
-- `Reisetagebuch/CSV_Reisetagebücher` is the CSV output directory.
+- `Reisetagebuch/CSV_Reisetagebücher` is the CSV output directory under the calculated `repository`. With the current defaults, it is outside `VisualizationPlaces`.
 
-Replace these expressions with paths to your own data and output directory. You can use paths relative to a verified project root or explicit `Path(...)` values. Both console and graphical modes use the configured register and output directories; they do not ask you to select these directories at runtime. The console asks for the XML path directly, while the graphical dialogue starts in the configured input directory or its nearest existing ancestor.
+For example, if your data repository `BEBB_Data_WIP` is a sibling of `VisualizationPlaces`, set `repository = script_path.parents[1]` and keep the `data_dir` expression. To save CSVs inside the tutorial repository, you could change the third return value to `repository / 'exports'`. This is one possible layout; replace the expressions with paths that match your own data. In particular, the place-register directory must match the destination used in Step 1a. The two scripts do not synchronise their directory settings automatically.
+
+You can use paths relative to a verified project root or explicit `Path(...)` values. Both console and graphical modes use the configured register and output directories; they do not ask you to select these directories at runtime. The console asks for the XML path directly, while the graphical dialogue starts in the configured input directory or its nearest existing ancestor.
 
 `existing_initial_dir()` finds that existing ancestor. `csv_filename()` validates the output filename and adds `.csv` if needed. The output directory is created during export, but the input XML and register directory must already exist.
 
@@ -375,7 +380,7 @@ def choose_gui(root, xml_dir, register_default, output_dir):
 
 The CSV uses UTF-8 with a byte order mark (BOM), semicolons as separators, and double quotes around every field. Before writing, `export_csv()` adds route data through `add_routes()`.
 
-The first ten columns contain the complete place-reference records. The additional columns are described in section 8a. One combined import template is used for the example Nodegoat model; see the [detailed import guide (German)](../A3_Step_3_CreateVisualisation/1_CreateModel/2_Nodegoat_ImportCSV_README_Deutsch.md) for the mappings.
+The CSV contains 22 columns. The first ten contain the place-reference data; the additional columns are described in section 8a. One combined import template is used for the example Nodegoat model; see the [CSV import guide](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md) for the mappings.
 
 For your own project, ensure that the CSV field names, date format, separator, and import mappings agree.
 
@@ -407,7 +412,7 @@ def export_csv(xml_file, register_dir, output_file):
 
 ### 8a. Adding route data to the same CSV
 
-`add_routes()` groups visits by `Person_ID` and `Reise_ID` and connects consecutive visits in XML/CSV order. It stores each line on the departure reference's row. `von_Beleg` contains that row's `Beleg_ID`; `nach_Beleg` contains the next visit's ID. `Abschnitt_ID` combines these IDs with the separator `__nach__`.
+`add_routes()` groups visits by `Person_ID` and `Reise_ID` and connects consecutive exported visits in XML/CSV order. Mentions do not become route endpoints. The function does not sort by `Station` or by date, so multiple visits on the same day retain their order in the source. It stores each line on the departure reference's row. `von_Beleg` contains that row's `Beleg_ID`; `nach_Beleg` contains the next visit's ID. `Abschnitt_ID` combines these IDs with the separator `__nach__`.
 
 `Reihenfolge` numbers the possible pairs per traveller and journey. Skipped pairs leave gaps in this sequence.
 
@@ -423,7 +428,23 @@ def export_csv(xml_file, register_dir, output_file):
 | `Geometrie` | GeoJSON LineString with coordinates in longitude, latitude order |
 | `Verlauf_Hinweis` | Reason for a skipped connection, or a note marking the journey's last visit |
 
-Coordinates are checked for finite values within valid longitude and latitude ranges. Dates are read as `DD-MM-YYYY` or `YYYY-MM-DD` and written as `DD-MM-YYYY`. A pair produces no route if coordinates are missing or invalid, both points are identical, dates cannot be interpreted to the day, or the end date precedes the start date. The reason is recorded in `Verlauf_Hinweis`; the other route fields remain empty. The last visit also receives a note. Skipped stations are not bridged.
+For route creation, coordinates must be finite and within valid longitude and latitude ranges. Dates are read as `DD-MM-YYYY` or `YYYY-MM-DD` and written as `DD-MM-YYYY`. A pair produces no route if coordinates are missing or invalid, both points are identical, dates cannot be interpreted to the day, or the end date precedes the start date. Connections between different points on the same day are allowed. The reason for an omitted connection is recorded in `Verlauf_Hinweis`; the other route fields remain empty. The last visit also receives a note.
+
+These checks control route creation only. The original `Datum`, `Latitude`, and `Longitude` values remain in the CSV, even if they cannot be used for a route. Review them before importing points into Nodegoat.
+
+A visit retained in the CSV with unusable coordinates or dates is not skipped over to connect its neighbours. However, references omitted earlier because they had no date are absent from the route grouping altogether; check these omissions when interpreting the resulting journey.
+
+The diagnostic messages are retained in German:
+
+| Verlauf_Hinweis | Meaning |
+|---|---|
+| `Koordinaten fehlen oder sind ungueltig` | One or both endpoints have missing, non-numeric, non-finite, or out-of-range coordinates. |
+| `Identische Koordinaten` | Both endpoints have identical coordinates. |
+| `Datum nicht tagesgenau interpretierbar` | One or both dates cannot be parsed as a full calendar date. |
+| `Datum rueckwaerts` | The destination date precedes the departure date. |
+| `Letzter Aufenthalt dieser Reise` | This is the last exported visit in the journey and has no outgoing connection. |
+
+For a candidate pair, the first applicable failure reason is recorded in the order shown above. The final visit is marked separately.
 
 The lines directly connect recorded coordinates. They do not reconstruct historical roads or the traveller's exact path. Check whether this representation and the visit ordering suit your research question.
 
@@ -563,3 +584,17 @@ if __name__ == '__main__':
 ```
 
 </details>
+
+## Check the CSV before import
+
+The completion message reports the output path and number of exported place references. This is the number of CSV data rows, excluding the header; it is not the number of unique places or valid route segments. An export can finish successfully while individual references have no coordinates or outgoing route.
+
+Check a small selection against the diary and register:
+
+- Every row has the expected `Person_ID`, `Reise_ID`, and unique `Beleg_ID`.
+- Both visits and mentions have the expected date and coordinates in `Datum`, `Latitude`, and `Longitude`, wherever these are available. Missing or invalid values have been investigated.
+- `Relation` and `Station` agree with the source annotation. Mentions have no outgoing route fields; their `Punkt_` fields copy the original date and coordinates.
+- For a valid route, `von_Beleg` and `nach_Beleg` identify the intended consecutive visits, and `Geometrie` stores longitude before latitude.
+- Final visits and omitted connections have an appropriate `Verlauf_Hinweis`. Check that missing dates have not removed stations needed to interpret the journey.
+
+For the combined map described in the next step, import `Datum`, `Latitude`, and `Longitude` into **Verortung**, and `Datum_Start`, `Datum_Ende`, and `Geometrie` into **Verlauf**. Leave the three `Punkt_` columns unmapped. Continue with [Step 3.1: Create the Data Model](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md) and [Step 3.2: Import the CSV](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md).
