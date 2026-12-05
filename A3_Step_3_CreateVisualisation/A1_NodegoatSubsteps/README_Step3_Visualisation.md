@@ -14,7 +14,7 @@ Click the **gear icon beside the visualisation icons** to open **Visualisation S
 
 ## 2. Configure the scope
 
-The scope determines which related records and sub-objects are included. Starting from **Person**, select the incoming connection **Person ← Ortsbeleg** through **↑ Person**. This follows the reference from place occurrences back to their traveller in reverse so that the traveller's place references are included. Incoming and outgoing arrows are explained in the official [Scope documentation](https://nodegoat.net/documentation.p/450.m/81/scope).
+The scope determines which related records and sub-objects are included. Starting from **Person**, select the incoming connection **Person ← Ortsbeleg** through **↑ Person**. This includes the Ortsbeleg records whose **Person** field references the selected traveller. Incoming and outgoing arrows are explained in the official [Scope documentation](https://nodegoat.net/documentation.p/450.m/81/scope).
 
 In the Ortsbeleg branch, enable both sub-objects:
 

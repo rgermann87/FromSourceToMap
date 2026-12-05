@@ -15,6 +15,23 @@ $navbar-padding-y: .85rem;
 .navbar-brand { font-weight: 650; letter-spacing: -.025em; }
 .navbar .nav-link { font-size: 1rem; }
 .navbar { box-shadow: 0 1px 0 rgba(0,0,0,.08); }
+.navbar-institution-logo { display: block; width: auto; max-width: none; }
+.navbar-logo-unibe { height: 56px; }
+.navbar-logo-bez { height: 36px; }
+.navbar .nav-link:has(.navbar-institution-logo) {
+  display: flex;
+  align-items: center;
+  padding: 0 .75rem;
+  border-radius: 2px;
+}
+.navbar .nav-link:has(.navbar-institution-logo):hover { background: rgba(255,255,255,.08); }
+.navbar .nav-link:has(.navbar-institution-logo):focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
+@media (min-width: 992px) {
+  .navbar .navbar-nav { align-items: center; }
+}
 #quarto-sidebar { border-right: 1px solid $border-color; }
 .sidebar-title { color: $headings-color; font-size: 1.05rem; font-weight: 650; }
 .sidebar-navigation .sidebar-item { font-size: .95rem; }
@@ -25,6 +42,7 @@ $navbar-padding-y: .85rem;
 #TOC { font-size: .9rem; }
 #TOC ul { line-height: 1.6; }
 #quarto-document-content { padding-top: .8rem; }
+.guide-home #title-block-header { display: none; }
 h1 { letter-spacing: -.035em; font-weight: 650; }
 h2 { margin-top: 2.1rem; padding-top: .6rem; letter-spacing: -.02em; }
 h3 { margin-top: 1.55rem; }
@@ -35,6 +53,8 @@ p, li { line-height: 1.7; }
 .guide-intro h1 { font-size: clamp(2.1rem, 4vw, 3.1rem); line-height: 1.1; max-width: 15ch; margin-top: .75rem; }
 .guide-intro > p:not(:first-child) { max-width: 40rem; }
 .guide-intro .btn { margin: .5rem .5rem .25rem 0; font-size: 1rem; padding: .55rem .9rem; }
+.guide-intro a.btn-outline-primary { background: transparent; color: $primary; border: 1px solid $primary; }
+.guide-intro a.btn-outline-primary:hover { background: $primary; color: white; }
 .guide-map { width: 100%; border: 1px solid $border-color; border-radius: 5px; }
 .guide-caption { color: #657781; font-size: .9rem; }
 .quarto-figure img, main p > img { max-width: 100%; height: auto; }
@@ -52,6 +72,7 @@ div.sourceCode { border: 1px solid $border-color; border-radius: 4px; }
 .page-navigation { margin-top: 3rem; }
 .nav-footer { font-size: .9rem; }
 @media (max-width: 991px) {
+  .navbar .nav-link:has(.navbar-institution-logo) { width: fit-content; margin: .6rem 0; padding: 0; }
   .guide-intro h1 { font-size: 2.25rem; }
   main table { display: block; overflow-x: auto; }
   #quarto-document-content { padding-top: .25rem; }

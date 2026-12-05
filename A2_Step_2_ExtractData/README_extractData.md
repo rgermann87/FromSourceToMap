@@ -139,9 +139,9 @@ The script processes all `<rs type="place">` elements in the TEI XML. It records
 
 #### Identifier rules
 
-`Person_ID` is read from the header's author metadata using the TEI namespace `http://www.tei-c.org/ns/1.0`. In the example data, Jakob's ID is `pers_DE-588-118509950` and Niclaus's is `pers_DE-588-119166895`. These are examples, not values to copy into your own data. Export stops with an error if an author key is missing or different author identifiers occur. The example assumes that this author is the traveller; adapt this logic if your metadata distinguishes authors from travellers.
+`Person_ID` is read from the header's author metadata using the TEI namespace `http://www.tei-c.org/ns/1.0`. In the example data, Jacob's ID is `pers_DE-588-118509950` and Niclaus's is `pers_DE-588-119166895`. These are examples, not values to copy into your own data. Export stops with an error if an author key is missing or different author identifiers occur. The example assumes that this author is the traveller; adapt this logic if your metadata distinguishes authors from travellers.
 
-Each XML file is treated as one journey. For example, Jakob's file produces `Reise_ID` = `S_Reisebuechlein_1676_991170522084805501`. The chosen CSV output filename does not affect this ID. If one file contains several journeys that must be kept separate, split the input or adapt the grouping logic before using the example workflow.
+Each XML file is treated as one journey. For example, Jacob's file produces `Reise_ID` = `S_Reisebuechlein_1676_991170522084805501`. The chosen CSV output filename does not affect this ID. If one file contains several journeys that must be kept separate, split the input or adapt the grouping logic before using the example workflow.
 
 `Beleg_ID` is constructed as follows:
 

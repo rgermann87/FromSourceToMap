@@ -1,6 +1,7 @@
 ---
 title: "Visualising Places"
 title-block-style: none
+body-classes: guide-home
 toc: false
 ---
 
@@ -15,7 +16,7 @@ Explore the places in the Bernoulli travel diaries, from identifying a name in t
 [About the project](project.qmd){.btn .btn-outline-primary}
 :::
 
-![Prototype visualisation of the Bernoulli travel diaries](B1_images/2026_10_19_ScreenshotNodegoat.png){.guide-map}
+![](B1_images/Step23_Nodegoat_Visualisation5.png){.guide-map fig-alt="Prototype visualisation of the Bernoulli travel diaries"}
 
 [Prototype of the geographical visualisation in Nodegoat.]{.guide-caption}
 

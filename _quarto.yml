@@ -38,6 +38,14 @@ website:
         href: project.qmd
       - text: "Resources"
         href: resources.qmd
+      - text: '![University of Bern – DH Lab](/B1_images/Logos/unibe.svg){.navbar-institution-logo .navbar-logo-unibe}'
+        href: https://dhbern.github.io/dh-lab/
+        target: _blank
+        rel: "noopener noreferrer"
+      - text: '![Bernoulli-Euler-Zentrum – Bernoulli-Euler Online](/B1_images/Logos/BEZ.png){.navbar-institution-logo .navbar-logo-bez}'
+        href: https://bebb.unibas.ch/
+        target: _blank
+        rel: "noopener noreferrer"
     right:
       - icon: github
         href: https://github.com/rgermann87/VisualizationPlaces

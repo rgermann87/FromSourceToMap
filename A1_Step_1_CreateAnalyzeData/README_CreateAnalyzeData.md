@@ -2,7 +2,7 @@
 
 Before extracting coordinates or building a map, check whether the source texts and place register contain the information needed for the intended visualisation. The aim in this example is to show places mentioned in travel diaries while distinguishing places actually visited from those merely mentioned.
 
-The examples below use the diaries of Jacob I and Niclaus I Bernoulli. Their transcriptions and a prototype edition are already available for this workflow; see the [project overview and source descriptions](../README.md). 
+The examples below use the diaries of Jacob I and Niclaus I Bernoulli. Their transcriptions and a prototype edition are already available for this workflow; see the [project overview and source descriptions](../README.md).
 
 *For other projects, adapt the preparation steps, annotation conventions, and selection criteria to your own sources.*
 
@@ -15,6 +15,8 @@ The examples below use the diaries of Jacob I and Niclaus I Bernoulli. Their tra
 ## 1. Assess the source material
 
 First establish what is already available: facsimiles, a transcription, TEI markup, and a place register. If you start with images or unstructured text, prepare and review a transcription before adding place annotations.
+
+In the Bernoulli example, the original handwritten diaries and older typewritten transcriptions were scanned. OCR was applied only to the typewritten pages. The manuscript images provide the basis for checking the transcribed wording.
 
 Check that place names are marked consistently as `<rs type="place">` and linked to the correct register entries through their `key` attributes. A historical spelling in the diary and a modern name in the register can refer to the same place. The link should identify the place without replacing the original wording of the transcription.
 
@@ -71,7 +73,7 @@ Keep unresolved references in the source data and document the uncertainty. Do n
 
 The suitability of a coordinate depends on the feature it represents and the question the map is intended to answer. A register can contain a correctly identified region or river whose representative point would be misleading as a travel station.
 
-The example project uses mostly the following categories. Its initial grouping was informed by conventions from the hallernet.org project ([République des Lettres](https://republique-des-lettres.ch/)). The technical values below match the current register-creation script; *adapt this classification to your own sources and research question*.
+The example project uses the following categories. Its initial grouping was informed by conventions from the hallernet.org project ([République des Lettres](https://republique-des-lettres.ch/)). The technical values below match the current register-creation script; *adapt this classification to your own sources and research question*.
 
 | Category value | Meaning | Data entry in the example script |
 |---|---|---|
@@ -86,7 +88,7 @@ The example project uses mostly the following categories. Its initial grouping w
 
 For populated places, the script reads coordinates, country codes, alternative names, and links from the GeoNames response where available. Review these values in the generated XML. For the remaining categories, information is researched using sources such as maps and Wikipedia and then entered manually. The [place-register guide](A1a_CreatingRegister/README_CreatePlaceRegister.md) explains the fields and entry conventions in detail.
 
-This example uses points rather than boundaries or river geometries. For areas such as lakes, regions, or countries, it uses a representative point, preferably near the centre. For rivers, it uses with a few exceptions the source. These choices simplify data preparation but do not describe the extent of an area, the course of a river, or the location where a traveller crossed it. Historical changes in borders and river courses would require further modelling to represent accurately.
+This example uses points rather than boundaries or river geometries. For areas such as lakes, regions, or countries, it uses a representative point, preferably near the centre. For rivers, it usually uses the river's source. These choices simplify data preparation but do not describe the extent of an area, the course of a river, or the location where a traveller crossed it. Historical changes in borders and river courses would require further modelling to represent accurately.
 
 Populated-place coordinates often provide a useful basis for a journey overview, but they still need checking: a settlement's representative point is not necessarily the location of a particular building or stop. Review the references individually and record any exclusions or coordinate choices. A category alone does not establish that a place was visited.
 

@@ -1,80 +1,95 @@
+# Visualising Places from Travel Diaries
+
+This repository documents a practical workflow for turning place references in historical travel diaries into a geographical visualisation. The aim is to distinguish places actually visited from places merely mentioned in the text.
+
+This guide accompanies the DH Lab course at the University of Bern (Autumn Semester 2026) and draws on the travel-diary subproject of the [Basel Edition of the Bernoulli Correspondence (BEBB)](https://bebb.unibas.ch/). The BEBB is based at the Bernoulli-Euler-Zentrum of the University of Basel.
+
 ## Project Status
 
-**This project is currently under development.**
+**This project is under development.** The repository contains example scripts, instructions, and a prototype visualisation. Documentation and results may change as the data and workflow are reviewed.
 
-The repository contains work in progress, including documentation, scripts, and data processing workflows. The content is subject to change and may not yet be complete.
+The examples use project-specific data structures and settings. When applying the workflow to other sources, adapt the file paths, annotation conventions, identifiers, and visualisation settings described in the individual guides.
 
-A public website with further documentation and results is planned.
+A Quarto website scaffold provides a local preview of the documentation with a navigation menu. See the [website preview instructions](https://github.com/rgermann87/VisualizationPlaces/blob/main/website/README.md) for setup and rendering.
 
-## Workflow: Visualisation of Locations from Travel Diaries (Using the Bernoulli Family's Travel Diaries as an Example)
+## Historical Sources
 
-### Short Description
+The broader BEBB diary subproject includes travel diaries by three members of the Bernoulli family. The worked examples in this guide focus on Jacob I and Niclaus I Bernoulli.
 
-This is a subproject of the Basel Edition of the Bernoulli Correspondence (BEBB). In addition to letters, the edition also includes other texts, among them three travel diaries written by different members of the Bernoulli family.
+| Traveller | Source |
+|---|---|
+| Jacob I Bernoulli (1655–1705) | [Reisebüchlein, 1676–1683, on e-manuscripta](https://www.e-manuscripta.ch/bau/content/titleinfo/3526103) |
+| Niclaus I Bernoulli (1687–1759) | [Reisebüchlein, 1705–1719, on e-manuscripta](https://www.e-manuscripta.ch/bau/content/titleinfo/4296175) |
+| Johann II Bernoulli (1710–1790) | Part of the wider diary project; no facsimile link is provided here. |
 
-The aim is to visualise the locations mentioned in these travel diaries on a map, distinguishing between places visited and places merely mentioned.
+Consult the [BEBB platform](https://bebb.unibas.ch/) for the edition and its historical context. The manuscript facsimiles and the edited texts serve different purposes: the facsimiles allow the original wording to be checked, while the workflow processes prepared TEI XML files and their place register.
 
-As part of the DH Lab course at the University of Bern (Autumn Semester 2026), a workflow will be developed and documented.
+In this example, older typewritten transcriptions were scanned alongside the original diaries. OCR was applied only to the typewritten pages. The preparation step covers reviewing the text, marking place references, and linking them to register entries.
 
-### Sources
+## Required Software and Inputs
 
-- **Jakob I Bernoulli (1655–1705):** [Reisebüchlein von Jakob I Bernoulli](https://www.e-manuscripta.ch/bau/content/titleinfo/3526103)
-- **Niclaus I Bernoulli (1687–1759):** [Reisebüchlein von Niklaus I Bernoulli](https://www.e-manuscripta.ch/content/titleinfo/4296175)
-- **Johann II Bernoulli (1710–1790):** Facsimiles are not yet available.
+- Diary texts encoded in TEI XML and the corresponding place-register XML files.
+- An XML editor, such as Oxygen, to inspect and review the texts and register entries.
+- Python 3. The place-register script also requires `requests` and Tkinter. The extraction script uses Python's standard library and offers a console option when Tkinter is unavailable. See the individual guides for setup details.
+- A [Nodegoat](https://nodegoat.net/) account with permission to configure the data model, import CSV files, and work with the intended project.
 
-**Textedition of the source:**
+## Workflow
 
-- [Basel Edition of the Bernoulli Correspondence – Related Texts](https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts)
+Follow the three steps below in order. A register entry identifies a place; a place reference records one occurrence of that place in a diary. Repeated references remain separate records, even when they share the same register entry or coordinates. The distinction between a visit and a mention belongs to each individual reference.
 
-### Examples of Existing Visualisations
+### [Step 1: Create and/or Analyse Data](A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md)
 
-Examples of geographical visualisations can already be found in the following digital scholarly editions:
+Review the available transcriptions, TEI markup, and place register. Identify missing information and check whether the data support the intended visualisation.
 
-- [Johann Conrad Fischer Edition](https://www.johannconradfischer.com/de/)
-- [Alexander von Humboldt – Digital Edition](https://edition-humboldt.de/index.xql?l=de)
+- Check that place names are marked consistently and linked to the correct register entries.
+- Review place identifications, coordinates, and dates against the source passages.
+- Distinguish visits from mentions using the diary's context and a documented annotation convention.
+- Create missing register entries using [Step 1a: Create Place Register Entries](A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/README_CreatePlaceRegister.md).
 
-## [Step 1: Create and/or Analyse Data](A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md)
+In this example, a non-empty `n` attribute on `<rs type="place">` marks a visited station and records its station number. Adapt the extraction logic if your project uses a different convention.
 
-The first step depends on the type and state of the available source material.
+### [Step 2: Extract Data](A2_Step_2_ExtractData/README_extractData.md)
 
-**Questions and tasks:**
+Use [XML_Datenherausziehen.py](A2_Step_2_ExtractData/XML_Datenherausziehen.py) to extract place references and associated route data from a selected diary XML file and its register.
 
-- Is a transcription already available, or does one still need to be created?
-- Have the place names already been tagged?
-- What information is available in the registers? Do they contain the data required for geographical visualisation?
-- Are the existing data suitable for further processing?
+Each run produces one combined CSV. Each data row represents one place reference, with its identifiers, date, and coordinates where available. Suitable visits also receive an outgoing line to the next suitable visit. Mentions have no outgoing route.
 
-## [Step 2: Extract Data](A2_Step_2_ExtractData/README_extractData.md)
+Configure the input and output paths before running the script. Then check the exported records, identifiers, dates, and coordinates before importing the CSV into Nodegoat.
 
-**Questions and tasks:**
+### [Step 3: Create a Visualisation](A3_Step_3_CreateVisualisation/README_Visualisation.md)
 
-- Decide which data should be included in the visualisation.
-- Extract the relevant information and prepare it for further processing in a structured format, preferably CSV rather than Excel.
+Import the checked CSV into Nodegoat and configure the geographical display. Complete the substeps in this order:
 
+1. [Create the data model](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md) for travellers, individual place references, points, and routes.
+2. [Import the CSV](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md), matching the identifiers and fields to the model.
+3. [Configure the visualisation](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step3_Visualisation.md), including the scope, route display, colours, and legend.
 
-## [Step 3: Create a Visualisation](A3_Step_3_CreateVisualisation/README_Visualisation.md)
+The example displays both visits and mentions as points where usable coordinates exist, with lines between suitable consecutive visits.
 
-**Questions and tasks:**
+![Prototype Nodegoat map of place references from the Bernoulli travel diaries](B1_images/Step23_Nodegoat_Visualisation5.png)
 
-- Import the extracted data into a visualisation platform such as Nodegoat.
-- Configure the data model and geographical visualisation.
-- Distinguish between locations visited and locations merely mentioned in the travel diaries.
+## Adapting the Example
 
-**Required software and tools:**
+Before reusing the scripts, check the settings documented in each guide:
 
-- Nodegoat
+- **Paths:** configure the diary, place-register, and output directories. Some original script paths point outside this repository.
+- **Register creation:** adapt the GeoNames username, place categories, languages, and identifier conventions.
+- **Source markup:** check the TEI structure, register links, date encoding, and rules for marking visits.
+- **CSV and Nodegoat:** keep field names, identifiers, category values, and import mappings consistent. The example retains German names in the scripts and data model, explained in the English instructions.
 
+## Interpreting the Result and Further Work
 
-**Example: Prototype of the travel diary visualisation**
+The map depends on the source annotations and coordinate choices. Route lines directly connect recorded stations; they do not reconstruct historical roads or establish the traveller's exact path. Missing or unsuitable data can leave references without a visible point or route, and repeated references can overlap at the same coordinates.
 
-![Travel Diaries – Nodegoat Prototype](B1_images/Step23_Nodegoat_Visualisation5.png)
+Further work may include checking more passages against the map, improving the documentation of uncertain identifications and coordinate choices, and extending the worked examples to additional diaries.
 
+## Related Digital Editions
 
-## Conclusion & Future Steps
-- Some Text
-- Some Text
+For other examples of geographical visualisation in digital scholarly editions, see:
+
+- [Johann Conrad Fischer's travel diaries](https://www.johannconradfischer.com/de/)
+- [edition humboldt digital](https://edition-humboldt.de/)
 
 ## Licence
 
 The source code in this repository is licensed under the [MIT License](LICENSE).
-

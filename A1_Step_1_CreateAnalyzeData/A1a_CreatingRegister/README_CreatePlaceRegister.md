@@ -59,7 +59,7 @@ Choose a point according to the feature being described:
 
 - **Individual sites or point features:** locate the identified feature as precisely as the evidence allows.
 - **Areas, including lakes, mountain ranges, and regions:** choose a representative point, preferably near the centre, and explain the choice where it could affect interpretation.
-- **Rivers:** this example project uses the river's source as its representative point. This is an editorial convention; it does not identify where a traveller crossed or followed the river.
+- **Rivers:** this example project usually uses the river's source as its representative point. Document any exceptions. This is an editorial convention; it does not identify where a traveller crossed or followed the river.
 
 A representative point is not a boundary, river course, or exact itinerary. Decide whether such entries are suitable for your later visualisation. If a place cannot be reliably located, leave its coordinates empty and explain the uncertainty in the notes rather than inventing a precise point.
 
