@@ -19,7 +19,7 @@ project:
     - LICENSE
 
 website:
-  title: "Visualising Places"
+  title: "From Source to Map"
   description: "A practical guide to mapping places from the Bernoulli travel diaries."
   page-navigation: true
   back-to-top-navigation: true
@@ -32,10 +32,10 @@ website:
     foreground: "#ffffff"
     pinned: true
     left:
-      - text: "The guide"
-        href: A1_Step_1_CreateAnalyzeData/index.qmd
       - text: "About the project"
         href: project.qmd
+      - text: "The guide"
+        href: A1_Step_1_CreateAnalyzeData/index.qmd
       - text: "Resources"
         href: resources.qmd
       - text: '![University of Bern – DH Lab](/B1_images/Logos/unibe.svg){.navbar-institution-logo .navbar-logo-unibe}'
@@ -89,6 +89,7 @@ format:
     theme:
       - default
       - website/styles.scss
+    include-after-body: website/navbar-active.html
     lang: en
     toc: true
     toc-title: "On this page"

@@ -1,0 +1,35 @@
+<script>
+// With one shared sidebar, Quarto marks the first navbar link as active on
+// every page. Match the current URL and group workflow pages under The guide.
+document.addEventListener("DOMContentLoaded", () => {
+  const brand = document.querySelector(".navbar-brand");
+  const links = [...document.querySelectorAll(".navbar .navbar-nav .nav-link")];
+  if (!brand) return;
+
+  const root = new URL(".", brand.href);
+  const current = new URL(window.location.href);
+  const normalise = path => path.replace(/\/index\.html$/, "/").replace(/\/$/, "");
+  const matches = (link, url) => {
+    const target = new URL(link.href);
+    return target.origin === url.origin && normalise(target.pathname) === normalise(url.pathname);
+  };
+
+  let selected = links.find(link => matches(link, current));
+  const exactMatch = Boolean(selected);
+  const guideFolders = [
+    "A1_Step_1_CreateAnalyzeData/",
+    "A2_Step_2_ExtractData/",
+    "A3_Step_3_CreateVisualisation/"
+  ];
+  if (!selected && guideFolders.some(folder => current.pathname.startsWith(new URL(folder, root).pathname))) {
+    const guide = new URL("A1_Step_1_CreateAnalyzeData/index.html", root);
+    selected = links.find(link => matches(link, guide));
+  }
+
+  links.forEach(link => {
+    link.classList.toggle("active", link === selected);
+    link.removeAttribute("aria-current");
+  });
+  if (selected) selected.setAttribute("aria-current", exactMatch ? "page" : "location");
+});
+</script>

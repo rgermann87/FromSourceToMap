@@ -1,4 +1,4 @@
-# Visualising Places from Travel Diaries
+# From Source to Map - A digital Humanities Workflow Using the Bernoulli Travel Diaries
 
 This repository documents a practical workflow for turning place references in historical travel diaries into a geographical visualisation. The aim is to distinguish places actually visited from places merely mentioned in the text.
 

@@ -30,6 +30,7 @@ The helper binds to `127.0.0.1`. Stop it with Ctrl+C when finished. The preview 
 |---|---|
 | [`_quarto.yml`](../_quarto.yml) | Top menu, left sidebar, page order, search, and website settings. |
 | [`website/styles.scss`](styles.scss) | Colours, typography, spacing, and responsive layout. |
+| [`website/navbar-active.html`](navbar-active.html) | Highlights the current top-menu item and groups workflow pages under The guide. |
 | [`index.qmd`](../index.qmd) | The website's welcome page. |
 | [`resources.qmd`](../resources.qmd) | Script downloads and project links. |
 | Existing `README*.md` files | The content of the instructions; continue editing these files normally. |

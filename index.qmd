@@ -1,5 +1,5 @@
 ---
-title: "Visualising Places"
+title: "From Source to Map"
 title-block-style: none
 body-classes: guide-home
 toc: false
@@ -8,7 +8,9 @@ toc: false
 ::: {.guide-intro}
 [Digital humanities · A practical workflow]{.guide-eyebrow}
 
-# From travel diaries to a map
+# From Source to Map
+
+[A Digital Humanities Workflow Using the Bernoulli Travel Diaries]{.guide-subtitle}
 
 Explore the places in the Bernoulli travel diaries, from identifying a name in the source to distinguishing visits and mentions on a map.
 
