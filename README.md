@@ -12,7 +12,7 @@ The examples draw on the travel-diary subproject of the [Basel Edition of the Be
 
 The examples use project-specific data structures and settings. When applying the workflow to other sources, adapt the file paths, annotation conventions, identifiers, and visualisation settings described in the individual guides.
 
-A Quarto website scaffold provides a local preview of the documentation with a navigation menu. See the [website preview instructions](https://github.com/rgermann87/VisualizationPlaces/blob/main/website/README.md) for setup and rendering.
+The documentation website is built with Quarto, including its navigation menu and sidebar. See the [website instructions](https://github.com/rgermann87/FromSourceToMap/blob/main/website/README.md) for local previews and publication on GitHub Pages.
 
 ## Historical Sources
 

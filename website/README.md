@@ -47,8 +47,22 @@ quarto render
 
 Output goes to `_site/`. The output and local Quarto cache are ignored by Git. Use a local HTTP preview for search and other browser features; opening `_site/index.html` directly is useful for a quick look but may limit those features.
 
-## Later publication on GitHub Pages
+## Publish on GitHub Pages
 
-Previewing and rendering create local output. Publishing on GitHub Pages is a separate step, after the content and design have been reviewed. Choose one of the methods in the official [Quarto GitHub Pages guide](https://quarto.org/docs/publishing/github-pages.html), such as a GitHub Actions workflow or Quarto's publishing command.
+The [publishing workflow](../.github/workflows/publish.yml) installs Quarto 1.11.9, renders the complete website, and deploys the generated `_site/` directory. It runs whenever changes are pushed to `main` and can also be started manually. Code execution remains disabled by the project's `execute: eval: false` setting.
+
+Set up GitHub Pages once:
+
+1. Open the repository's [Settings → Pages](https://github.com/rgermann87/FromSourceToMap/settings/pages).
+2. Under **Build and deployment**, set **Source** to **GitHub Actions**.
+3. Commit and push the project files, including `.github/workflows/publish.yml`, to `main`.
+4. Open the repository's **Actions** tab and wait for **Publish Quarto website** to finish successfully. If the files were already pushed before changing the Pages setting, rerun the workflow or use **Run workflow**.
+5. Open [the published website](https://rgermann87.github.io/FromSourceToMap/) and check the navigation, sidebar, images, and downloads.
+
+The website URL is configured as `website.site-url` in `_quarto.yml`. Update it, the repository links, and these instructions if the repository name changes.
+
+Quarto creates the navigation and sidebar when rendering the website. Publishing the source files directly through the default Jekyll build can instead display the repository README without the Quarto layout. The workflow above publishes the complete rendered site, including its styles, JavaScript, and images. `_site/` and `.quarto/` remain ignored by Git.
+
+For further details, see the official [Quarto GitHub Pages guide](https://quarto.org/docs/publishing/github-pages.html) and [GitHub's custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 
 The navigation options are documented in [Quarto Website Navigation](https://quarto.org/docs/websites/website-navigation.html); content reuse is explained in [Includes](https://quarto.org/docs/authoring/includes.html).

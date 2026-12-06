@@ -20,6 +20,8 @@ project:
 
 website:
   title: "From Source to Map"
+  site-url: https://rgermann87.github.io/FromSourceToMap/
+  repo-url: https://github.com/rgermann87/FromSourceToMap
   description: "A practical guide to mapping places from the Bernoulli travel diaries."
   page-navigation: true
   back-to-top-navigation: true
@@ -55,7 +57,7 @@ website:
         rel: "noopener noreferrer"
     right:
       - icon: github
-        href: https://github.com/rgermann87/VisualizationPlaces
+        href: https://github.com/rgermann87/FromSourceToMap
         aria-label: "Project repository on GitHub"
   sidebar:
     title: "Workflow guide"
@@ -91,7 +93,7 @@ website:
       <span class="footer-author">Raphael Germann · DH Lab, University of Bern · 2026</span>
     right:
       - text: "Source code on GitHub"
-        href: https://github.com/rgermann87/VisualizationPlaces
+        href: https://github.com/rgermann87/FromSourceToMap
 
 format:
   html:

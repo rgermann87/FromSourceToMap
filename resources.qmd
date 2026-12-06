@@ -16,7 +16,7 @@ These scripts accompany the guide. Check the project-specific settings described
 - [About the project and its historical sources](project.qmd)
 - [Research literature and full references](project.qmd#references)
 - [Basel Edition of the Bernoulli Correspondence](https://bebb.dmi.unibas.ch/exist/apps/bebb/related_texts)
-- [Project repository on GitHub](https://github.com/rgermann87/VisualizationPlaces)
+- [Project repository on GitHub](https://github.com/rgermann87/FromSourceToMap)
 - [Nodegoat](https://nodegoat.net/)
 
 ## Licence
