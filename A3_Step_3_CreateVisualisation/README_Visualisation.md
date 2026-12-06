@@ -49,4 +49,6 @@ A point represents a recorded place reference. A route line directly connects re
 
 After configuring the map, check it against a few passages in the diary and the imported records. Confirm that mentions have no outgoing routes, that the intended travellers and dates are included, and that the legend explains the colours.
 
+**Methodological context:** [Andrews and van Zundert (2018, pp. 28–30)](../README.md#ref-andrews-van-zundert-2018) explain how interfaces contribute to scholarly interpretation. Here, colours distinguish visits from mentions, while lines suggest a sequence of movement. Explain these choices in the legend and accompanying text, including the limits of representative points and direct station-to-station connections. Readers should be able to relate the display back to the recorded evidence.
+
 Start with [Step 3.1: Create the Data Model](A1_NodegoatSubsteps/README_Step1_Model.md).

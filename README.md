@@ -2,7 +2,9 @@
 
 This repository documents a practical workflow for turning place references in historical travel diaries into a geographical visualisation. The aim is to distinguish places actually visited from places merely mentioned in the text.
 
-This guide accompanies the DH Lab course at the University of Bern (Autumn Semester 2026) and draws on the travel-diary subproject of the [Basel Edition of the Bernoulli Correspondence (BEBB)](https://bebb.unibas.ch/). The BEBB is based at the Bernoulli-Euler-Zentrum of the University of Basel.
+This workflow and its documentation were developed by **Raphael Germann** as part of the DH Lab course at the University of Bern (Autumn Semester 2026).
+
+The examples draw on the travel-diary subproject of the [Basel Edition of the Bernoulli Correspondence (BEBB)](https://bebb.unibas.ch/). The BEBB is based at the Bernoulli-Euler-Zentrum of the University of Basel.
 
 ## Project Status
 
@@ -25,6 +27,16 @@ The broader BEBB diary subproject includes travel diaries by three members of th
 Consult the [BEBB platform](https://bebb.unibas.ch/) for the edition and its historical context. The manuscript facsimiles and the edited texts serve different purposes: the facsimiles allow the original wording to be checked, while the workflow processes prepared TEI XML files and their place register.
 
 In this example, older typewritten transcriptions were scanned alongside the original diaries. OCR was applied only to the typewritten pages. The preparation step covers reviewing the text, marking place references, and linking them to register entries.
+
+## Methodological Background
+
+Three research contributions provide a framework for reflecting on the workflow and its modelling choices.
+
+[Schöch (2013, sections 1–2)](#ref-schoech-2013) treats humanities data as selective representations and discusses annotated TEI texts as “smart data”. The place register and visit annotations in this workflow make selected diary information available for computational processing. A place name alone cannot establish a visit. These annotations therefore require contextual reading, and the dataset captures only particular aspects of the historical sources.
+
+[Craig (2025, pp. 750–751)](#ref-craig-2025) offers a methodological comparison through his mapping of place allusions in early modern drama. He distinguishes place-name forms from geographical locations and describes contextual checking, coordinate assignment, and CSV-based mapping. Here, register keys connect historical spellings to identified places, while separate records preserve individual occurrences. The travel diaries also require a distinction between visits and mentions. Craig's literary corpus and this project's historical travel accounts support different interpretations, even where their data-processing steps are comparable.
+
+[Andrews and van Zundert (2018, especially pp. 28–30)](#ref-andrews-van-zundert-2018) argue that an interface contributes to the scholarly argument through its presentation and functionality. Applied to this map, colour categories and the choice to connect visits influence how readers understand the source. The legend must explain the distinction between visits and mentions, and the documentation must state what the lines represent. Direct connections between recorded stations cannot establish the historical route. Checking the map against diary passages helps reveal misleading classifications or coordinate choices.
 
 ## Required Software and Inputs
 
@@ -83,12 +95,40 @@ The map depends on the source annotations and coordinate choices. Route lines di
 
 Further work may include checking more passages against the map, improving the documentation of uncertain identifications and coordinate choices, and extending the worked examples to additional diaries.
 
+## Use of Generative AI
+
+This project involved iterative collaboration with generative AI. The extent of assistance varied across the different stages of the workflow.
+
+I developed the original place-register Python script independently over approximately three weeks. I also created the first prototype of the extraction script without AI assistance. Generative AI supported later improvements to both scripts, with more extensive assistance during subsequent revisions of the extraction script.
+
+AI assisted with research into historical places and with parts of place-name recognition. Some suggestions contained incorrect or invented identifications, demonstrating the need to check results against the diary passages and independent reference material.
+
+AI provided substantial assistance with translating, structuring and revising the English documentation, explaining the Python scripts, and implementing and adapting the Quarto website. Further assistance covered presentation wording, speaker notes and layout adjustments. AI also helped assess the relevance of research literature and draft the methodological discussion and references.
+
+I supplied the source material, historical context and project requirements, directed successive revisions, and made the decisions about the intended representation. I remain responsible for interpreting the diaries, verifying code behaviour and scholarly claims, and approving the final documentation and presentation.
+
+The AI tools used in this project were ChatGPT and Codex (OpenAI) and Gemini (Google). Research and place-name recognition involved ChatGPT and Gemini. Programming assistance primarily involved ChatGPT, with occasional use of Gemini for specific questions. ChatGPT and Codex supported the documentation and presentation revisions, while Codex also supported the website implementation.
+
 ## Related Digital Editions
 
 For other examples of geographical visualisation in digital scholarly editions, see:
 
 - [Johann Conrad Fischer's travel diaries](https://www.johannconradfischer.com/de/)
 - [edition humboldt digital](https://edition-humboldt.de/)
+
+## References
+
+<a id="ref-andrews-van-zundert-2018"></a>
+
+Andrews, Tara L., and Joris J. van Zundert. 2018. “What Are You Trying to Say? The Interface as an Integral Element of Argument.” In *Digital Scholarly Editions as Interfaces*, edited by Roman Bleier, Martina Bürgermeister, Helmut W. Klug, Frederike Neuber, and Gerlinde Schneider, 3–33. Schriften des Instituts für Dokumentologie und Editorik 12. Norderstedt: Books on Demand. [Open-access chapter and publication record](https://kups.ub.uni-koeln.de/9106/).
+
+<a id="ref-craig-2025"></a>
+
+Craig, Hugh. 2025. “The geography of tragedy: mapping allusions to places in a set of Shakespearean plays.” *Digital Scholarship in the Humanities* 40 (3): 747–761. [https://doi.org/10.1093/llc/fqaf055](https://doi.org/10.1093/llc/fqaf055).
+
+<a id="ref-schoech-2013"></a>
+
+Schöch, Christof. 2013. “Big? Smart? Clean? Messy? Data in the Humanities.” *Journal of Digital Humanities* 2 (3). [Read the article](https://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/).
 
 ## Licence
 

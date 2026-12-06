@@ -30,6 +30,9 @@ website:
   navbar:
     background: "#173e49"
     foreground: "#ffffff"
+    title: >-
+      <span class="navbar-site-title">From Source to Map</span>
+      <span class="navbar-site-subtitle">A Digital Humanities Workflow Using the Bernoulli Travel Diaries</span>
     pinned: true
     left:
       - text: "About the project"
@@ -42,7 +45,11 @@ website:
         href: https://dhbern.github.io/dh-lab/
         target: _blank
         rel: "noopener noreferrer"
-      - text: '![Bernoulli-Euler-Zentrum – Bernoulli-Euler Online](/B1_images/Logos/BEZ.png){.navbar-institution-logo .navbar-logo-bez}'
+      - text: '![Bernoulli-Euler-Zentrum (BEZ)](/B1_images/Logos/BEZ.png){.navbar-institution-logo .navbar-logo-bez}'
+        href: https://bez.unibas.ch/de/
+        target: _blank
+        rel: "noopener noreferrer"
+      - text: "BEBB"
         href: https://bebb.unibas.ch/
         target: _blank
         rel: "noopener noreferrer"
@@ -79,7 +86,9 @@ website:
       - text: "Resources"
         href: resources.qmd
   page-footer:
-    left: "Visualising Places · Bernoulli travel diaries"
+    left: |
+      From Source to Map · A Digital Humanities Workflow Using the Bernoulli Travel Diaries<br>
+      <span class="footer-author">Raphael Germann · DH Lab, University of Bern · 2026</span>
     right:
       - text: "Source code on GitHub"
         href: https://github.com/rgermann87/VisualizationPlaces

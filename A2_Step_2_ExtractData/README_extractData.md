@@ -137,6 +137,8 @@ The script processes all `<rs type="place">` elements in the TEI XML. It records
 - `Reise_ID` (journey ID): the selected XML filename without `.xml`, shared by all references from that file.
 - `Beleg_ID` (reference ID): a unique identifier for a place occurrence, combining `Reise_ID` with an existing `xml:id` or a six-digit position number.
 
+**Methodological context:** [Craig (2025, pp. 750–751)](../README.md#ref-craig-2025) distinguishes place-name forms from geographical locations when preparing textual references for mapping. In this workflow, `Key` connects the wording in `Ortschaft` to a register entry, while `Beleg_ID` identifies each occurrence. Counting exported references therefore answers a different question from counting distinct places. Craig maps literary allusions; the visit category used here requires additional evidence from the diary's context.
+
 #### Identifier rules
 
 `Person_ID` is read from the header's author metadata using the TEI namespace `http://www.tei-c.org/ns/1.0`. In the example data, Jacob's ID is `pers_DE-588-118509950` and Niclaus's is `pers_DE-588-119166895`. These are examples, not values to copy into your own data. Export stops with an error if an author key is missing or different author identifiers occur. The example assumes that this author is the traveller; adapt this logic if your metadata distinguishes authors from travellers.

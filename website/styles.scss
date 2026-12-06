@@ -13,6 +13,17 @@ $navbar-padding-y: .85rem;
 
 /*-- scss:rules --*/
 .navbar-brand { font-weight: 650; letter-spacing: -.025em; }
+.navbar-brand .navbar-title { display: block; max-width: 13rem; white-space: normal; }
+.navbar-site-title { display: block; white-space: nowrap; }
+.navbar-site-subtitle {
+  display: block;
+  margin-top: .15rem;
+  font-size: .62rem;
+  font-weight: 400;
+  line-height: 1.25;
+  letter-spacing: 0;
+  white-space: normal;
+}
 .navbar .nav-link { font-size: 1rem; }
 .navbar .navbar-nav .nav-link { color: #ffffff; }
 .navbar .navbar-nav .nav-link.active,
@@ -81,7 +92,9 @@ div.sourceCode { border: 1px solid $border-color; border-radius: 4px; }
 .callout { margin-top: 1.5rem; }
 .page-navigation { margin-top: 3rem; }
 .nav-footer { font-size: .9rem; }
+.footer-author { font-size: .8rem; color: #617883; }
 @media (max-width: 991px) {
+  .navbar-site-title { font-size: 1.05rem; }
   .navbar .nav-link:has(.navbar-institution-logo) { width: fit-content; margin: .6rem 0; padding: 0; }
   .guide-intro h1 { font-size: clamp(1.75rem, 5.5vw, 2.25rem); }
   main table { display: block; overflow-x: auto; }

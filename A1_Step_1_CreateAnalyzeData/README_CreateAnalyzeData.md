@@ -138,6 +138,8 @@ In this example, a non-empty `n` attribute on `<rs type="place">` marks a visite
 
 This is a project-specific annotation convention. If your XML uses `n` differently, adapt the extraction logic before applying it to your data. Check the annotation manually: an unmarked reference will be classified as a mention by the program even if its context actually describes a visit.
 
+**Methodological context:** [Schöch (2013, section 2)](../README.md#ref-schoech-2013) discusses explicit TEI annotation. Here, visit and mention labels record contextual interpretations. Review them against the diary: the program processes the encoded classification.
+
 ![XML place reference with a register key and the station attribute n](../B1_images/A5_ExampleXMLN.png)
 
 The screenshot shows a place reference linked to a register entry through `key`, with `n="694"` marking its station number. These attributes serve different purposes: `key` identifies the place, while `n` classifies this occurrence as a visit and records its station information.
