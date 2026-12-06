@@ -132,4 +132,8 @@ Schöch, Christof. 2013. “Big? Smart? Clean? Messy? Data in the Humanities.”
 
 ## Licence
 
-The source code in this repository is licensed under the [MIT License](LICENSE).
+Source code, including the Python scripts, website code and code examples in the documentation, is licensed under the [MIT License](LICENSE).
+
+Original documentation text by Raphael Germann in the Markdown and Quarto files and the corresponding rendered website is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Third-party materials, including institutional logos, manuscript reproductions, quotations and third-party content visible in screenshots, retain their original rights status and applicable terms. They are excluded from these licence grants. Please consult the respective source credits.
