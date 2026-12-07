@@ -1,4 +1,4 @@
-# Step 1: Create and/or Analyse Data
+# 1. Prepare and analyse the data
 
 Before extracting coordinates or building a map, check whether the source texts and place register contain the information needed for the intended visualisation. The aim in this example is to show places mentioned in travel diaries while distinguishing places actually visited from those merely mentioned.
 
@@ -20,7 +20,7 @@ In the Bernoulli example, the original handwritten diaries and older typewritten
 
 Check that place names are marked consistently as `<rs type="place">` and linked to the correct register entries through their `key` attributes. A historical spelling in the diary and a modern name in the register can refer to the same place. The link should identify the place without replacing the original wording of the transcription.
 
-Where an identified place has no register entry, follow [Step 1a: Create Place Register Entries](A1a_CreatingRegister/README_CreatePlaceRegister.md). Reuse an existing entry for repeated references to the same place. Each occurrence in the diary remains a separate place reference, even when several occurrences share one register key.
+Where an identified place has no register entry, follow [1.1 Create a place register](A1a_CreatingRegister/README_CreatePlaceRegister.md). Reuse an existing entry for repeated references to the same place. Each occurrence in the diary remains a separate place reference, even when several occurrences share one register key.
 
 ## 2. Identify places and record uncertainty
 
@@ -183,4 +183,4 @@ The example documentation records the following counts after visit annotation. T
 
 Where possible, assign stable, unique `xml:id` values to individual place occurrences. The extraction script uses them to build reference identifiers; otherwise, it uses positions in document order, which can change when references are inserted or removed.
 
-Continue with [Step 2: Extract Data](../A2_Step_2_ExtractData/README_extractData.md). The combined CSV can include points for both visited and mentioned places, while outgoing route lines are generated only between suitable consecutive visits by the same traveller on the same journey.
+Continue with [2. Extract the data](../A2_Step_2_ExtractData/README_extractData.md). The combined CSV can include points for both visited and mentioned places, while outgoing route lines are generated only between suitable consecutive visits by the same traveller on the same journey.

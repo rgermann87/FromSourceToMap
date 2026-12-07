@@ -1,5 +1,5 @@
 ---
-title: "1a. Create a place register"
+title: "1.1 Create a place register"
 readme-source: "README_CreatePlaceRegister.md"
 ---
 

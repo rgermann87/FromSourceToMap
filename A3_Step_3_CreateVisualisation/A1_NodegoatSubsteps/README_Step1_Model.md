@@ -1,6 +1,6 @@
-# Step 3.1: Create the Data Model in Nodegoat
+# 3.1 Create the data model
 
-This step requires access to [Nodegoat](https://nodegoat.net/) and permission to edit the model and project settings. Keep a checked CSV from [Step 2: Extract Data](../../A2_Step_2_ExtractData/README_extractData.md) available so that you can compare its headings with the fields below.
+This step requires access to [Nodegoat](https://nodegoat.net/) and permission to edit the model and project settings. Keep a checked CSV from [2. Extract the data](../../A2_Step_2_ExtractData/README_extractData.md) available so that you can compare its headings with the fields below.
 
 The example model distinguishes travellers, individual place references, and connections between visited stations. Under **Model → Model → Object Types**, create two object types:
 

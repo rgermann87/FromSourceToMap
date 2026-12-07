@@ -1,8 +1,8 @@
-# Step 2: Extract Data
+# 2. Extract the data
 
 This guide uses the BEBB travel diaries as an example of extracting place references from TEI XML and preparing them for visualisation in Nodegoat. Each run processes one selected XML file as one journey by a single traveller and produces one combined CSV containing place references and associated route data.
 
-Before starting, complete [Step 1: Create and/or Analyse Data](../A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md) and, where necessary, [create missing place-register entries](../A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/README_CreatePlaceRegister.md). The script expects a UTF-8 diary XML file and a directory of place-register XML files.
+Before starting, complete [1. Prepare and analyse the data](../A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md) and, where necessary, [1.1 Create a place register](../A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/README_CreatePlaceRegister.md). The script expects a UTF-8 diary XML file and a directory of place-register XML files.
 
 **Required software:** Python 3. The script uses Python's standard library; no third-party packages are required. The graphical interface also requires Tkinter. If it is unavailable, use `--console`.
 
@@ -256,7 +256,7 @@ def extract_data(xml_file, register_dir):
 - `register/places` contains the place-register XML files.
 - `Reisetagebuch/CSV_Reisetagebücher` is the CSV output directory under the calculated `repository`. With the current defaults, it is outside `VisualizationPlaces`.
 
-For example, if your data repository `BEBB_Data_WIP` is a sibling of `VisualizationPlaces`, set `repository = script_path.parents[1]` and keep the `data_dir` expression. To save CSVs inside the tutorial repository, you could change the third return value to `repository / 'exports'`. This is one possible layout; replace the expressions with paths that match your own data. In particular, the place-register directory must match the destination used in Step 1a. The two scripts do not synchronise their directory settings automatically.
+For example, if your data repository `BEBB_Data_WIP` is a sibling of `VisualizationPlaces`, set `repository = script_path.parents[1]` and keep the `data_dir` expression. To save CSVs inside the tutorial repository, you could change the third return value to `repository / 'exports'`. This is one possible layout; replace the expressions with paths that match your own data. In particular, the place-register directory must match the destination used in Step 1.1. The two scripts do not synchronise their directory settings automatically.
 
 You can use paths relative to a verified project root or explicit `Path(...)` values. Both console and graphical modes use the configured register and output directories; they do not ask you to select these directories at runtime. The console asks for the XML path directly, while the graphical dialogue starts in the configured input directory or its nearest existing ancestor.
 
@@ -599,4 +599,4 @@ Check a small selection against the diary and register:
 - For a valid route, `von_Beleg` and `nach_Beleg` identify the intended consecutive visits, and `Geometrie` stores longitude before latitude.
 - Final visits and omitted connections have an appropriate `Verlauf_Hinweis`. Check that missing dates have not removed stations needed to interpret the journey.
 
-For the combined map described in the next step, import `Datum`, `Latitude`, and `Longitude` into **Verortung**, and `Datum_Start`, `Datum_Ende`, and `Geometrie` into **Verlauf**. Leave the three `Punkt_` columns unmapped. Continue with [Step 3.1: Create the Data Model](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md) and [Step 3.2: Import the CSV](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md).
+For the combined map described in the next step, import `Datum`, `Latitude`, and `Longitude` into **Verortung**, and `Datum_Start`, `Datum_Ende`, and `Geometrie` into **Verlauf**. Leave the three `Punkt_` columns unmapped. Continue with [3.1 Create the data model](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md) and [3.2 Import the CSV](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md).

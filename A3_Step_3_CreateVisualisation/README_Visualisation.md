@@ -1,6 +1,6 @@
-# Step 3: Create a Visualisation
+# 3. Create a visualisation
 
-This step turns the combined CSV from [Step 2: Extract Data](../A2_Step_2_ExtractData/README_extractData.md) into a geographical visualisation in Nodegoat. The example shows points for visited and mentioned places and direct connections between suitable consecutive visits.
+This step turns the combined CSV from [2. Extract the data](../A2_Step_2_ExtractData/README_extractData.md) into a geographical visualisation in Nodegoat. The example shows points for visited and mentioned places and direct connections between suitable consecutive visits.
 
 **Required software and access:**
 
@@ -22,9 +22,9 @@ Check that the CSV contains the expected 22 columns, that identifiers are presen
 
 | Substep | Task | Result |
 |---|---|---|
-| [3.1: Create the data model](A1_NodegoatSubsteps/README_Step1_Model.md) | Create Person and Ortsbeleg, including the optional Verortung and Verlauf sub-objects. | A model that can store travellers, individual place references, points, and routes. |
-| [3.2: Import the CSV](A1_NodegoatSubsteps/README_Step2_CSVimport.md) | Upload the CSV, map its columns, link references to people, and check the imported records. | One Ortsbeleg record per imported CSV data row. |
-| [3.3: Configure the visualisation](A1_NodegoatSubsteps/README_Step3_Visualisation.md) | Set the scope, display imported geometry, and define colours by traveller and category. | A map distinguishing visits, mentions, and outgoing travel routes. |
+| [3.1 Create the data model](A1_NodegoatSubsteps/README_Step1_Model.md) | Create Person and Ortsbeleg, including the optional Verortung and Verlauf sub-objects. | A model that can store travellers, individual place references, points, and routes. |
+| [3.2 Import the CSV](A1_NodegoatSubsteps/README_Step2_CSVimport.md) | Upload the CSV, map its columns, link references to people, and check the imported records. | One Ortsbeleg record per imported CSV data row. |
+| [3.3 Configure the map](A1_NodegoatSubsteps/README_Step3_Visualisation.md) | Set the scope, display imported geometry, and define colours by traveller and category. | A map distinguishing visits, mentions, and outgoing travel routes. |
 
 Complete the model and create the Person records before importing the place references. The CSV import links its `Person_ID` values to those existing records.
 
@@ -51,4 +51,4 @@ After configuring the map, check it against a few passages in the diary and the 
 
 **Methodological context:** [Andrews and van Zundert (2018, pp. 28–30)](../README.md#ref-andrews-van-zundert-2018) explain how interfaces contribute to scholarly interpretation. Here, colours distinguish visits from mentions, while lines suggest a sequence of movement. Explain these choices in the legend and accompanying text, including the limits of representative points and direct station-to-station connections. Readers should be able to relate the display back to the recorded evidence.
 
-Start with [Step 3.1: Create the Data Model](A1_NodegoatSubsteps/README_Step1_Model.md).
+Start with [3.1 Create the data model](A1_NodegoatSubsteps/README_Step1_Model.md).

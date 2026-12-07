@@ -1,4 +1,4 @@
-# Step 1a: Create Place Register Entries
+# 1.1 Create a place register
 
 A place register identifies the locations mentioned in the source texts and supplies the coordinates needed for later visualisation. This example uses [1_Aufnahme_Orte_versionDataWIP_1.0.py](1_Aufnahme_Orte_versionDataWIP_1.0.py) to create one XML file per place in the BEBB project.
 

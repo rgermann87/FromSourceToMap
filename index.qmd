@@ -28,9 +28,9 @@ The guide is organised into three stages. Use the menu on the left to move betwe
 
 | Stage | What you will work with |
 |---|---|
-| [Prepare and analyse the data](A1_Step_1_CreateAnalyzeData/index.qmd) | Source texts, place references, register entries, and the distinction between visits and mentions. |
-| [Extract the data](A2_Step_2_ExtractData/index.qmd) | A Python script that creates a combined CSV with place references and route geometry. |
-| [Create a visualisation](A3_Step_3_CreateVisualisation/index.qmd) | A Nodegoat model, CSV import mappings, and geographical display settings. |
+| [1. Prepare and analyse the data](A1_Step_1_CreateAnalyzeData/index.qmd) | Source texts, place references, register entries, and the distinction between visits and mentions. |
+| [2. Extract the data](A2_Step_2_ExtractData/index.qmd) | A Python script that creates a combined CSV with place references and route geometry. |
+| [3. Create a visualisation](A3_Step_3_CreateVisualisation/index.qmd) | A Nodegoat model, CSV import mappings, and geographical display settings. |
 
 ::: {.callout-note title="A guide in progress"}
 This project uses the Bernoulli travel diaries as an example. The documentation is being developed, and the workflow needs to be adapted to other sources and projects.

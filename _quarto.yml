@@ -69,21 +69,21 @@ website:
         href: index.qmd
       - text: "About the project"
         href: project.qmd
-      - section: "1. Prepare the data"
+      - section: "1. Prepare and analyse the data"
         href: A1_Step_1_CreateAnalyzeData/index.qmd
         contents:
-          - text: "Create a place register"
+          - text: "1.1 Create a place register"
             href: A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/index.qmd
       - text: "2. Extract the data"
         href: A2_Step_2_ExtractData/index.qmd
       - section: "3. Create a visualisation"
         href: A3_Step_3_CreateVisualisation/index.qmd
         contents:
-          - text: "3.1 Data model"
+          - text: "3.1 Create the data model"
             href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/model.qmd
-          - text: "3.2 CSV import"
+          - text: "3.2 Import the CSV"
             href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/csv-import.qmd
-          - text: "3.3 Map settings"
+          - text: "3.3 Configure the map"
             href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/visualisation.qmd
       - text: "Resources"
         href: resources.qmd

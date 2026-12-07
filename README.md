@@ -1,4 +1,4 @@
-# From Source to Map - A digital Humanities Workflow Using the Bernoulli Travel Diaries
+# From Source to Map - A Digital Humanities Workflow Using the Bernoulli Travel Diaries
 
 This repository documents a practical workflow for turning place references in historical travel diaries into a geographical visualisation. The aim is to distinguish places actually visited from places merely mentioned in the text.
 
@@ -49,18 +49,18 @@ Three research contributions provide a framework for reflecting on the workflow 
 
 Follow the three steps below in order. A register entry identifies a place; a place reference records one occurrence of that place in a diary. Repeated references remain separate records, even when they share the same register entry or coordinates. The distinction between a visit and a mention belongs to each individual reference.
 
-### [Step 1: Create and/or Analyse Data](A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md)
+### [1. Prepare and analyse the data](A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md)
 
 Review the available transcriptions, TEI markup, and place register. Identify missing information and check whether the data support the intended visualisation.
 
 - Check that place names are marked consistently and linked to the correct register entries.
 - Review place identifications, coordinates, and dates against the source passages.
 - Distinguish visits from mentions using the diary's context and a documented annotation convention.
-- Create missing register entries using [Step 1a: Create Place Register Entries](A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/README_CreatePlaceRegister.md).
+- Create missing register entries using [1.1 Create a place register](A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/README_CreatePlaceRegister.md).
 
 In this example, a non-empty `n` attribute on `<rs type="place">` marks a visited station and records its station number. Adapt the extraction logic if your project uses a different convention.
 
-### [Step 2: Extract Data](A2_Step_2_ExtractData/README_extractData.md)
+### [2. Extract the data](A2_Step_2_ExtractData/README_extractData.md)
 
 Use [XML_Datenherausziehen.py](A2_Step_2_ExtractData/XML_Datenherausziehen.py) to extract place references and associated route data from a selected diary XML file and its register.
 
@@ -68,13 +68,13 @@ Each run produces one combined CSV. Each data row represents one place reference
 
 Configure the input and output paths before running the script. Then check the exported records, identifiers, dates, and coordinates before importing the CSV into Nodegoat.
 
-### [Step 3: Create a Visualisation](A3_Step_3_CreateVisualisation/README_Visualisation.md)
+### [3. Create a visualisation](A3_Step_3_CreateVisualisation/README_Visualisation.md)
 
 Import the checked CSV into Nodegoat and configure the geographical display. Complete the substeps in this order:
 
-1. [Create the data model](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md) for travellers, individual place references, points, and routes.
-2. [Import the CSV](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md), matching the identifiers and fields to the model.
-3. [Configure the visualisation](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step3_Visualisation.md), including the scope, route display, colours, and legend.
+- [3.1 Create the data model](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md) for travellers, individual place references, points, and routes.
+- [3.2 Import the CSV](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md), matching the identifiers and fields to the model.
+- [3.3 Configure the map](A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step3_Visualisation.md), including the scope, route display, colours, and legend.
 
 The example displays both visits and mentions as points where usable coordinates exist, with lines between suitable consecutive visits.
 

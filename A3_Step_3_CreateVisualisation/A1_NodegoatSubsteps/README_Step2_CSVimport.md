@@ -1,6 +1,6 @@
-# Step 3.2: Import the Combined CSV into Nodegoat
+# 3.2 Import the CSV
 
-Use the combined CSV produced in [Step 2: Extract Data](../../A2_Step_2_ExtractData/README_extractData.md). Each file corresponds to one selected diary XML file, treated as one journey by one traveller. Each data row represents a place reference: a visit or mention, plus an outgoing route where applicable.
+Use the combined CSV produced in [2. Extract the data](../../A2_Step_2_ExtractData/README_extractData.md). Each file corresponds to one selected diary XML file, treated as one journey by one traveller. Each data row represents a place reference: a visit or mention, plus an outgoing route where applicable.
 
 Before importing, complete the [data model](README_Step1_Model.md) and create the Person records. Every `Person_ID` in the CSV must match the identifier of the intended existing Person record. Different journeys by the same traveller should link to that same person.
 
@@ -93,4 +93,4 @@ Check these cases against the source CSV:
 - A reference without usable coordinates remains a record, even if it cannot be shown as a point.
 - Every reference links to the correct Person, and repeated references to the same place remain separate records with different Beleg_ID values.
 
-Validate the combined model and import with these cases in your Nodegoat environment before relying on the map. Continue with [Step 3.3: Configure the Visualisation](README_Step3_Visualisation.md).
+Validate the combined model and import with these cases in your Nodegoat environment before relying on the map. Continue with [3.3 Configure the map](README_Step3_Visualisation.md).

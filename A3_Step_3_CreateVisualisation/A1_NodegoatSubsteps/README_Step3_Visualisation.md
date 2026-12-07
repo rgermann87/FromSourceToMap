@@ -1,4 +1,4 @@
-# Step 3.3: Configure the Visualisation
+# 3.3 Configure the map
 
 Before starting, create the person records and import the combined CSV as described in [Step 3.2](README_Step2_CSVimport.md). Place references must link to their travellers through **Person**. **Ortsbeleg** must contain the optional **Verortung** and **Verlauf** sub-objects.
 
