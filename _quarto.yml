@@ -47,10 +47,6 @@ website:
         href: https://dhbern.github.io/dh-lab/
         target: _blank
         rel: "noopener noreferrer"
-      - text: '![Bernoulli-Euler-Zentrum (BEZ)](/B1_images/Logos/BEZ.png){.navbar-institution-logo .navbar-logo-bez}'
-        href: https://bez.unibas.ch/de/
-        target: _blank
-        rel: "noopener noreferrer"
       - text: "BEBB"
         href: https://bebb.unibas.ch/
         target: _blank
