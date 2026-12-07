@@ -1,4 +1,4 @@
-# From Source to Map - A Digital Humanities Workflow Using the Bernoulli Travel Diaries
+# From Source to Map - Mapping the Bernoulli Itineraries – A Prototype Based on TEI Data from the BEBB
 
 This repository documents a practical workflow for turning place references in historical travel diaries into a geographical visualisation. The aim is to distinguish places actually visited from places merely mentioned in the text.
 

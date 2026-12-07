@@ -34,7 +34,7 @@ website:
     foreground: "#ffffff"
     title: >-
       <span class="navbar-site-title">From Source to Map</span>
-      <span class="navbar-site-subtitle">A Digital Humanities Workflow Using the Bernoulli Travel Diaries</span>
+      <span class="navbar-site-subtitle">Mapping the Bernoulli Itineraries – A Prototype Based on TEI Data from the BEBB</span>
     pinned: true
     left:
       - text: "About the project"
@@ -89,7 +89,7 @@ website:
         href: resources.qmd
   page-footer:
     left: |
-      From Source to Map · A Digital Humanities Workflow Using the Bernoulli Travel Diaries<br>
+      From Source to Map · Mapping the Bernoulli Itineraries – A Prototype Based on TEI Data from the BEBB<br>
       <span class="footer-author">Raphael Germann · DH Lab, University of Bern · 2026</span>
     right:
       - text: "Source code on GitHub"

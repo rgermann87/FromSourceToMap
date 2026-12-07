@@ -10,7 +10,7 @@ toc: false
 
 # From Source to Map
 
-[A Digital Humanities Workflow Using the Bernoulli Travel Diaries]{.guide-subtitle}
+[Mapping the Bernoulli Itineraries – A Prototype Based on TEI Data from the BEBB]{.guide-subtitle}
 
 Explore the places in the Bernoulli travel diaries, from identifying a name in the source to distinguishing visits and mentions on a map.
 
