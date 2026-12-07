@@ -15,7 +15,8 @@ $navbar-padding-y: .85rem;
 .navbar-brand { font-weight: 650; letter-spacing: -.025em; }
 .navbar-brand .navbar-title { display: block; max-width: 13rem; white-space: normal; }
 .navbar-site-title { display: block; white-space: nowrap; }
-.navbar-site-subtitle {
+.navbar-site-subtitle,
+.navbar-bebb-subtitle {
   display: block;
   margin-top: .15rem;
   font-size: .62rem;
@@ -24,6 +25,9 @@ $navbar-padding-y: .85rem;
   letter-spacing: 0;
   white-space: normal;
 }
+.navbar-bebb { display: block; }
+.navbar-bebb-title { display: block; font-weight: 700; line-height: 1.2; }
+.navbar-bebb-subtitle { white-space: nowrap; }
 .navbar .nav-link { font-size: 1rem; }
 .navbar .navbar-nav .nav-link { color: #ffffff; }
 .navbar .navbar-nav .nav-link.active,

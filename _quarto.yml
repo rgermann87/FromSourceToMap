@@ -47,7 +47,11 @@ website:
         href: https://dhbern.github.io/dh-lab/
         target: _blank
         rel: "noopener noreferrer"
-      - text: "BEBB"
+      - text: >-
+          <span class="navbar-bebb">
+          <span class="navbar-bebb-title">BEBB</span>
+          <span class="navbar-bebb-subtitle">Basler Edition der<br>Bernoulli-Briefwechsel</span>
+          </span>
         href: https://bebb.unibas.ch/
         target: _blank
         rel: "noopener noreferrer"
