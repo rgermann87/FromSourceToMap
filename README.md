@@ -38,18 +38,6 @@ Research literature provides a framework for reflecting on the workflow and its 
 
 [Andrews and van Zundert (2018, especially pp. 28–30)](D4_Literatur/BIBLIO_README.md#ref-andrews-van-zundert-2018) argue that an interface contributes to the scholarly argument through its presentation and functionality. Applied to this map, colour categories and the choice to connect visits influence how readers understand the source. The legend must explain the distinction between visits and mentions, and the documentation must state what the lines represent. Direct connections between recorded stations cannot establish the historical route. Checking the map against diary passages helps reveal misleading classifications or coordinate choices.
 
-### Blind spots and source criticism
-
-[The introduction to the Gedenkbuch edited by Carl Albrecht Bernoulli (1922, pp. 4–5)](D4_Literatur/BIBLIO_README.md#ref-bernoulli-1922) also shows why older research literature needs critical reading. Its racial-essentialist account of mathematical ability and defensive discussion of alleged Jewish ancestry raise questions about the ideological framing of family history. Such framing can carry antisemitic assumptions; its genealogical claims require assessment against documentary evidence.
-
-[Tent (2009, preface, pp. xi–xii)](D4_Literatur/BIBLIO_README.md#ref-tent-2009) draws attention to women's limited visibility in the available historical record. This raises a question for a map based on diaries by two male Bernoulli travellers: whose activities and perspectives are preserved, and whose remain difficult to trace? The current map represents place references; it does not measure women's participation.
-
-[Lang and Suárez Cronauer (2026, especially paragraphs 7–10, 24 and 40–43)](D4_Literatur/BIBLIO_README.md#ref-lang-suarez-cronauer-2026) help distinguish gaps in surviving records from omissions introduced during digitisation, annotation and visualisation. In this workflow, unresolved place identities, missing dates and unsuitable coordinates can limit what is exported or shown. Recording these selections and the contributions of those who prepared the data is part of source criticism.
-
-[Bender et al. (2021, sections 4 and 6)](D4_Literatur/BIBLIO_README.md#ref-bender-2021) discuss training-data bias and the risks of apparently convincing language-model output. Applied to this project, their critique supports checking AI-assisted place identifications against diary passages and independent references. An AI suggestion cannot supply evidence that is missing from the historical record.
-
-These questions connect to [Session 13: Data feminism](https://dhbern.github.io/introduction-to-dh/contents/sessions/13.html) in the Introduction to Digital Humanities course.
-
 Full references and further reading are listed in the [bibliography](D4_Literatur/BIBLIO_README.md).
 
 ## Required Software and Inputs

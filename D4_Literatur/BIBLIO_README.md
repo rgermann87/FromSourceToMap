@@ -16,7 +16,7 @@
 
   The genealogical claim and its ideological framing require separate assessment. Page 5 also questions the documentary evidence for the ancestry hypothesis and discusses cultural explanations of mathematical ability. The context of 1922 is part of analysing these arguments. Biographical and genealogical information should be checked against documentary sources and later scholarship.
 
-  [Introduction, p. 4](https://digital.ulb.hhu.de/ihd/content/pagetext/8761468) and [p. 5](https://digital.ulb.hhu.de/ihd/content/pagetext/8761469). See also [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
+  [Introduction, p. 4](https://digital.ulb.hhu.de/ihd/content/pagetext/8761468) and [p. 5](https://digital.ulb.hhu.de/ihd/content/pagetext/8761469).
 
   </details>
 
@@ -104,7 +104,7 @@
 
   Tent is the only woman author I have identified so far among the Bernoulli-focused works collected here. This observation is limited to my current selection.
 
-  [Publisher's preview: preface](https://api.pageplace.de/preview/DT0400.9781439865484_A24323917/preview-9781439865484_A24323917.pdf#page=13). See also [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
+  [Publisher's preview: preface](https://api.pageplace.de/preview/DT0400.9781439865484_A24323917/preview-9781439865484_A24323917.pdf#page=13).
 
   </details>
 
@@ -169,6 +169,8 @@
   *Language: English
   Discussed in the [Methodological Background](https://rgermann87.github.io/FromSourceToMap/project.html#methodological-background) section.*
 
+  *Course connection:* [Session 6: Data publication: the web as interface](https://dhbern.github.io/introduction-to-dh/contents/sessions/06.html). The chapter offers a perspective on interfaces as scholarly arguments. The [syllabus](https://dhbern.github.io/introduction-to-dh/contents/syllabus.html) assigns the introduction to the same edited volume as preparation for this session; the chapter cited here is a separate contribution.
+
   </details>
 
 
@@ -182,8 +184,6 @@
   *Language: English*
 
   The authors examine the environmental and social risks of large language models, including training-data bias and the tendency to mistake fluent output for understanding. Sections 4 and 6 are especially relevant to using ChatGPT and Gemini for historical place research: a plausible identification needs evidence from the diary and independent references. The article provides a critical framework; it does not evaluate the models used in this project. It complements Lang and Suárez Cronauer by examining how automated tools can reproduce existing imbalances.
-
-  *Project connection:* [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
 
   *Course connection:* [Session 13: Data feminism](https://dhbern.github.io/introduction-to-dh/contents/sessions/13.html), which also discusses Bender et al.
 
@@ -216,8 +216,6 @@
 
   The paper complements Schöch's discussion of constructed data and Andrews and van Zundert's critique of interfaces by drawing attention to the social conditions behind both.
 
-  *Project connection:* [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
-
   *Course connection:* [Session 13: Data feminism](https://dhbern.github.io/introduction-to-dh/contents/sessions/13.html).
 
   </details>
@@ -233,5 +231,34 @@
   *Language: English
   Discussed in the [Methodological Background](https://rgermann87.github.io/FromSourceToMap/project.html#methodological-background) section.*
 
+  *Course connection:* [Session 3: What is data? Forms of data and metadata](https://dhbern.github.io/introduction-to-dh/contents/sessions/03.html). Schöch's distinction between big, smart, clean and messy data helps frame the interpretive work involved in preparing and annotating the diary texts.
+
   </details>
 
+# About the bibliography
+
+This bibliography connects the historical study of the Bernoulli travel diaries with the digital methods used in this project. The Bernoulli section provides biographical context, the Grand Tour section situates the journeys within travel history, and the Digital Humanities section addresses data modelling, visualisation and critical reflection. Notes on individual works can be opened under “Notes and comments”.
+
+## Course connections
+
+The following connections relate to *Introduction to Digital Humanities*. The DH Lab project puts several of these questions into practice through the documented TEI-to-map workflow.
+
+| Course session | Literature and connection | Where to find the discussion on this website |
+| --- | --- | --- |
+| [Session 3: What is data? Forms of data and metadata](https://dhbern.github.io/introduction-to-dh/contents/sessions/03.html) | [Schöch (2013)](#ref-schoech-2013) provides the session's framework for discussing forms of humanities data. Here, explicit TEI annotations make selected diary information available for processing. | [Methodological Background](../README.md#methodological-background) and [Prepare and analyse the data](../A1_Step_1_CreateAnalyzeData/README_CreateAnalyzeData.md). |
+| [Session 6: Data publication: the web as interface](https://dhbern.github.io/introduction-to-dh/contents/sessions/06.html) | [Andrews and van Zundert (2018)](#ref-andrews-van-zundert-2018) connects to the session's theme of publication as part of the scholarly argument. The [syllabus](https://dhbern.github.io/introduction-to-dh/contents/syllabus.html) assigns the volume's introduction, rather than this chapter. | [Methodological Background](../README.md#methodological-background) and [Create a visualisation](../A3_Step_3_CreateVisualisation/README_Visualisation.md). |
+| [Session 10: Data analysis: geovisualisation](https://dhbern.github.io/introduction-to-dh/contents/sessions/10.html) | [Craig (2025)](#ref-craig-2025) is the session's case study. It offers a comparison for extracting, identifying and mapping textual place references. | [Methodological Background](../README.md#methodological-background) and [Extract the data](../A2_Step_2_ExtractData/README_extractData.md#extracting-place-and-date-information). |
+| [Session 12: LLMs: stochastic parrots and research agents](https://dhbern.github.io/introduction-to-dh/contents/sessions/12.html) | [Bender et al. (2021)](#ref-bender-2021) provides a critical perspective on fluent output, bias and verification. The session prepares the discussion in Session 13. | [Blind spots and source criticism](#blind-spots-and-source-criticism) and the project's [Use of Generative AI](../README.md#use-of-generative-ai) declaration. |
+| [Session 13: Data feminism](https://dhbern.github.io/introduction-to-dh/contents/sessions/13.html) | [Lang and Suárez Cronauer (2026)](#ref-lang-suarez-cronauer-2026) and [Bender et al. (2021)](#ref-bender-2021) connect questions of representation, research labour and power. | [Blind spots and source criticism](#blind-spots-and-source-criticism) below and the notes attached to these entries. |
+
+## Blind spots and source criticism
+
+The works collected here raise questions about both the historical record and the research literature used to interpret it.
+
+[Tent (2009, preface, pp. xi–xii)](#ref-tent-2009) highlights women's limited visibility in the available record. Missing references cannot establish a lack of historical activity. Her use of fictionalized scenes also requires a distinction between historical evidence and narrative reconstruction.
+
+The introduction to the [Gedenkbuch edited by Carl Albrecht Bernoulli (1922, pp. 4–5)](#ref-bernoulli-1922) uses racial-essentialist language and treats alleged Jewish ancestry defensively. This framing can be read as reflecting antisemitic assumptions. The evidence for a genealogical claim and the ideology through which it is presented require separate assessment; the historical context alone does not settle either question.
+
+[Lang and Suárez Cronauer (2026)](#ref-lang-suarez-cronauer-2026) extend this reflection to the selection, classification and labour involved in producing digital data. [Bender et al. (2021)](#ref-bender-2021) add a critique of bias and apparently convincing language-model output. For this project, these perspectives support documenting interpretive decisions and checking AI-assisted place identifications against diary passages and independent references. More detailed comments and source locations are included with the individual entries above.
+
+# Workflow
