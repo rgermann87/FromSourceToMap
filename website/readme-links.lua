@@ -3,6 +3,7 @@
 -- without changing the original documents.
 local pages = {
   ["README.md"] = "project.html",
+  ["BIBLIO_README.md"] = "index.html",
   ["README_CreateAnalyzeData.md"] = "index.html",
   ["README_CreatePlaceRegister.md"] = "index.html",
   ["README_extractData.md"] = "index.html",

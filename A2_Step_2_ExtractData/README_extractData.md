@@ -137,7 +137,7 @@ The script processes all `<rs type="place">` elements in the TEI XML. It records
 - `Reise_ID` (journey ID): the selected XML filename without `.xml`, shared by all references from that file.
 - `Beleg_ID` (reference ID): a unique identifier for a place occurrence, combining `Reise_ID` with an existing `xml:id` or a six-digit position number.
 
-**Methodological context:** [Craig (2025, pp. 750–751)](../README.md#ref-craig-2025) distinguishes place-name forms from geographical locations when preparing textual references for mapping. In this workflow, `Key` connects the wording in `Ortschaft` to a register entry, while `Beleg_ID` identifies each occurrence. Counting exported references therefore answers a different question from counting distinct places. Craig maps literary allusions; the visit category used here requires additional evidence from the diary's context.
+**Methodological context:** [Craig (2025, pp. 750–751)](../D4_Literatur/BIBLIO_README.md#ref-craig-2025) distinguishes place-name forms from geographical locations when preparing textual references for mapping. In this workflow, `Key` connects the wording in `Ortschaft` to a register entry, while `Beleg_ID` identifies each occurrence. Counting exported references therefore answers a different question from counting distinct places. Craig maps literary allusions; the visit category used here requires additional evidence from the diary's context.
 
 #### Identifier rules
 

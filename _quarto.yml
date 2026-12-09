@@ -5,6 +5,7 @@ project:
     - index.qmd
     - project.qmd
     - resources.qmd
+    - D4_Literatur/index.qmd
     - A1_Step_1_CreateAnalyzeData/index.qmd
     - A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/index.qmd
     - A2_Step_2_ExtractData/index.qmd
@@ -43,6 +44,8 @@ website:
         href: A1_Step_1_CreateAnalyzeData/index.qmd
       - text: "Resources"
         href: resources.qmd
+      - text: "Bibliography"
+        href: D4_Literatur/index.qmd
       - text: '![University of Bern – DH Lab](/B1_images/Logos/unibe.svg){.navbar-institution-logo .navbar-logo-unibe}'
         href: https://dhbern.github.io/dh-lab/
         target: _blank
@@ -87,6 +90,8 @@ website:
             href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/visualisation.qmd
       - text: "Resources"
         href: resources.qmd
+      - text: "Bibliography"
+        href: D4_Literatur/index.qmd
   page-footer:
     left: |
       From Source to Map · Mapping the Bernoulli Itineraries – A Prototype Based on TEI Data from the BEBB<br>

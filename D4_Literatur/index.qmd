@@ -1,0 +1,6 @@
+---
+title: "Bibliography"
+readme-source: "BIBLIO_README.md"
+---
+
+{{< include BIBLIO_README.md >}}

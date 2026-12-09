@@ -33,6 +33,7 @@ The helper binds to `127.0.0.1`. Stop it with Ctrl+C when finished. The preview 
 | [`website/navbar-active.html`](navbar-active.html) | Highlights the current top-menu item and groups workflow pages under The guide. |
 | [`index.qmd`](../index.qmd) | The website's welcome page. |
 | [`resources.qmd`](../resources.qmd) | Script downloads and project links. |
+| [`D4_Literatur/BIBLIO_README.md`](../D4_Literatur/BIBLIO_README.md) | Bibliography, including the Digital Humanities references. |
 | Existing `README*.md` files | The content of the instructions; continue editing these files normally. |
 | The `.qmd` wrappers next to the READMEs | Website titles and includes; they do not duplicate the instructions. |
 | [`website/readme-links.lua`](readme-links.lua) | Converts documentation links to website pages and avoids a duplicate main heading. |

@@ -32,11 +32,13 @@ In this example, older typewritten transcriptions were scanned alongside the ori
 
 Three research contributions provide a framework for reflecting on the workflow and its modelling choices.
 
-[Schöch (2013, sections 1–2)](#ref-schoech-2013) treats humanities data as selective representations and discusses annotated TEI texts as “smart data”. The place register and visit annotations in this workflow make selected diary information available for computational processing. A place name alone cannot establish a visit. These annotations therefore require contextual reading, and the dataset captures only particular aspects of the historical sources.
+[Schöch (2013, sections 1–2)](D4_Literatur/BIBLIO_README.md#ref-schoech-2013) treats humanities data as selective representations and discusses annotated TEI texts as “smart data”. The place register and visit annotations in this workflow make selected diary information available for computational processing. A place name alone cannot establish a visit. These annotations therefore require contextual reading, and the dataset captures only particular aspects of the historical sources.
 
-[Craig (2025, pp. 750–751)](#ref-craig-2025) offers a methodological comparison through his mapping of place allusions in early modern drama. He distinguishes place-name forms from geographical locations and describes contextual checking, coordinate assignment, and CSV-based mapping. Here, register keys connect historical spellings to identified places, while separate records preserve individual occurrences. The travel diaries also require a distinction between visits and mentions. Craig's literary corpus and this project's historical travel accounts support different interpretations, even where their data-processing steps are comparable.
+[Craig (2025, pp. 750–751)](D4_Literatur/BIBLIO_README.md#ref-craig-2025) offers a methodological comparison through his mapping of place allusions in early modern drama. He distinguishes place-name forms from geographical locations and describes contextual checking, coordinate assignment, and CSV-based mapping. Here, register keys connect historical spellings to identified places, while separate records preserve individual occurrences. The travel diaries also require a distinction between visits and mentions. Craig's literary corpus and this project's historical travel accounts support different interpretations, even where their data-processing steps are comparable.
 
-[Andrews and van Zundert (2018, especially pp. 28–30)](#ref-andrews-van-zundert-2018) argue that an interface contributes to the scholarly argument through its presentation and functionality. Applied to this map, colour categories and the choice to connect visits influence how readers understand the source. The legend must explain the distinction between visits and mentions, and the documentation must state what the lines represent. Direct connections between recorded stations cannot establish the historical route. Checking the map against diary passages helps reveal misleading classifications or coordinate choices.
+[Andrews and van Zundert (2018, especially pp. 28–30)](D4_Literatur/BIBLIO_README.md#ref-andrews-van-zundert-2018) argue that an interface contributes to the scholarly argument through its presentation and functionality. Applied to this map, colour categories and the choice to connect visits influence how readers understand the source. The legend must explain the distinction between visits and mentions, and the documentation must state what the lines represent. Direct connections between recorded stations cannot establish the historical route. Checking the map against diary passages helps reveal misleading classifications or coordinate choices.
+
+Full references and further reading are listed in the [bibliography](D4_Literatur/BIBLIO_README.md).
 
 ## Required Software and Inputs
 
@@ -115,20 +117,6 @@ For other examples of geographical visualisation in digital scholarly editions, 
 
 - [Johann Conrad Fischer's travel diaries](https://www.johannconradfischer.com/de/)
 - [edition humboldt digital](https://edition-humboldt.de/)
-
-## References
-
-<a id="ref-andrews-van-zundert-2018"></a>
-
-Andrews, Tara L., and Joris J. van Zundert. 2018. “What Are You Trying to Say? The Interface as an Integral Element of Argument.” In *Digital Scholarly Editions as Interfaces*, edited by Roman Bleier, Martina Bürgermeister, Helmut W. Klug, Frederike Neuber, and Gerlinde Schneider, 3–33. Schriften des Instituts für Dokumentologie und Editorik 12. Norderstedt: Books on Demand. [Open-access chapter and publication record](https://kups.ub.uni-koeln.de/9106/).
-
-<a id="ref-craig-2025"></a>
-
-Craig, Hugh. 2025. “The geography of tragedy: mapping allusions to places in a set of Shakespearean plays.” *Digital Scholarship in the Humanities* 40 (3): 747–761. [https://doi.org/10.1093/llc/fqaf055](https://doi.org/10.1093/llc/fqaf055).
-
-<a id="ref-schoech-2013"></a>
-
-Schöch, Christof. 2013. “Big? Smart? Clean? Messy? Data in the Humanities.” *Journal of Digital Humanities* 2 (3). [Read the article](https://journalofdigitalhumanities.org/2-3/big-smart-clean-messy-data-in-the-humanities/).
 
 ## Licence
 
