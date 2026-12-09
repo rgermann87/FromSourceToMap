@@ -2,6 +2,10 @@
 title: "Resources"
 ---
 
+## Presentation
+
+[View the presentation](presentation.qmd) given by Raphael Germann at the DH Lab, University of Bern, on 8 December 2026. The slides are also available as a [PDF download](C1_Presentation/VisualisationPlaces1.pdf){download="FromSourceToMap.pdf"}.
+
 ## Example scripts
 
 These scripts accompany the guide. Check the project-specific settings described in the relevant instructions before running them.

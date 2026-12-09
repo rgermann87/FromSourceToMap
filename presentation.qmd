@@ -1,0 +1,20 @@
+---
+title: "Presentation"
+toc: false
+---
+
+## From Source to Map
+
+*Mapping the Bernoulli Itineraries – A Prototype Based on TEI Data from the BEBB*
+
+**Raphael Germann**  
+DH Lab, University of Bern · 8 December 2026
+
+Slides from the presentation of the Bernoulli travel-diary mapping workflow.
+
+::: {.presentation-actions}
+[Open PDF](website/vendor/pdfjs/web/viewer.html?file=../../../../C1_Presentation/VisualisationPlaces1.pdf#zoom=page-fit){.btn .btn-primary target="_blank" rel="noopener noreferrer"}
+[Download PDF](C1_Presentation/VisualisationPlaces1.pdf){.btn .btn-outline-primary download="FromSourceToMap.pdf"}
+:::
+
+<iframe class="presentation-pdf" src="website/vendor/pdfjs/web/viewer.html?file=../../../../C1_Presentation/VisualisationPlaces1.pdf#zoom=page-fit" title="Presentation slides: From Source to Map" loading="lazy" allowfullscreen></iframe>

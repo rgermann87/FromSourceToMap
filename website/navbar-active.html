@@ -25,6 +25,10 @@ document.addEventListener("DOMContentLoaded", () => {
     const guide = new URL("A1_Step_1_CreateAnalyzeData/index.html", root);
     selected = links.find(link => matches(link, guide));
   }
+  if (!selected && normalise(current.pathname) === normalise(new URL("presentation.html", root).pathname)) {
+    const resources = new URL("resources.html", root);
+    selected = links.find(link => matches(link, resources));
+  }
 
   links.forEach(link => {
     link.classList.toggle("active", link === selected);

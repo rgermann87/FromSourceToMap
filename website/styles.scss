@@ -99,6 +99,9 @@ div.sourceCode { border: 1px solid $border-color; border-radius: 4px; }
 .page-navigation { margin-top: 3rem; }
 .nav-footer { font-size: .9rem; }
 .footer-author { font-size: .8rem; color: #617883; }
+.presentation-actions { margin: 1.25rem 0; }
+.presentation-actions > p { display: flex; flex-wrap: wrap; gap: .65rem; margin-bottom: 0; }
+.presentation-pdf { display: block; width: 100%; height: 75vh; min-height: 420px; border: 1px solid $border-color; border-radius: 4px; }
 @media (max-width: 991px) {
   .navbar-site-title { font-size: 1.05rem; }
   .navbar .nav-link:has(.navbar-institution-logo) { width: fit-content; margin: .6rem 0; padding: 0; }

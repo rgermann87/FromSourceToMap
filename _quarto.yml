@@ -5,6 +5,7 @@ project:
     - index.qmd
     - project.qmd
     - resources.qmd
+    - presentation.qmd
     - D4_Literatur/index.qmd
     - A1_Step_1_CreateAnalyzeData/index.qmd
     - A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/index.qmd
@@ -17,6 +18,9 @@ project:
     - B1_images/
     - A1_Step_1_CreateAnalyzeData/A1a_CreatingRegister/1_Aufnahme_Orte_versionDataWIP_1.0.py
     - A2_Step_2_ExtractData/XML_Datenherausziehen.py
+    - C1_Presentation/VisualisationPlaces1.pdf
+    - website/vendor/pdfjs/
+    - website/pdf-viewer-theme.css
     - LICENSE
 
 website:
@@ -90,6 +94,8 @@ website:
             href: A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/visualisation.qmd
       - text: "Resources"
         href: resources.qmd
+      - text: "Presentation"
+        href: presentation.qmd
       - text: "Bibliography"
         href: D4_Literatur/index.qmd
   page-footer:

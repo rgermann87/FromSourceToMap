@@ -2,12 +2,21 @@
 
 ## Bernoulli
 ### Biography
-- Bernoulli, Carl Albrecht. Gedenkbuch der Familie Bernoulli zum 300. Jahrestage ihrer Aufnahme in das Basler Bürgerrecht : 1622 - 1922. Helbing & Lichtenhahn, 1922. http://digital.ulb.hhu.de/ihd/8761449.
+
+<a id="ref-bernoulli-1922"></a>
+
+- Bernoulli, Carl Albrecht, ed. Gedenkbuch der Familie Bernoulli zum 300. Jahrestage ihrer Aufnahme in das Basler Bürgerrecht : 1622 - 1922. Helbing & Lichtenhahn, 1922. [Digitised volume](https://digital.ulb.hhu.de/ihd/8761449).
 
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
   
   *Language: German*
+
+  The introduction, “Genealogische Psychologie der Mathematiker Bernoulli” (pp. 4–5), requires particular source criticism. It links mathematical ability to blood, heredity and racial categories, while responding defensively to claims of Jewish ancestry. This racial-essentialist framework and the treatment of Jewish ancestry as a rumour to be rebutted can be read as reflecting antisemitic assumptions.
+
+  The genealogical claim and its ideological framing require separate assessment. Page 5 also questions the documentary evidence for the ancestry hypothesis and discusses cultural explanations of mathematical ability. The context of 1922 is part of analysing these arguments. Biographical and genealogical information should be checked against documentary sources and later scholarship.
+
+  [Introduction, p. 4](https://digital.ulb.hhu.de/ihd/content/pagetext/8761468) and [p. 5](https://digital.ulb.hhu.de/ihd/content/pagetext/8761469). See also [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
 
   </details>
 
@@ -80,13 +89,22 @@
 
   </details>
 
+<a id="ref-tent-2009"></a>
+
 - Tent, M. B. W. Leonhard Euler and the Bernoullis: mathematicians from Basel. A K Peters, 2009.
 
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
 
-  *Language: English
-Genre is very unclear. Although well-researched, these are largely fictional accounts of individual members of the Bernoulli family and Leonhard Euler, and how they came to discover various mathematical equations.*
+  *Language: English*
+
+  A historical narrative with fictionalized scenes and dialogue, as Tent explains in the preface (p. xii). Individual episodes need checking against historical sources.
+
+  In the preface (pp. xi–xii), Tent also highlights women's limited visibility in the available historical record. This raises a question for the diary map: whose activities and perspectives are recorded, and whose remain difficult to recover? Missing references cannot establish a lack of historical activity.
+
+  Tent is the only woman author I have identified so far among the Bernoulli-focused works collected here. This observation is limited to my current selection.
+
+  [Publisher's preview: preface](https://api.pageplace.de/preview/DT0400.9781439865484_A24323917/preview-9781439865484_A24323917.pdf#page=13). See also [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
 
   </details>
 
@@ -154,6 +172,24 @@ Genre is very unclear. Although well-researched, these are largely fictional acc
   </details>
 
 
+<a id="ref-bender-2021"></a>
+
+- Bender, Emily M., Timnit Gebru, Angelina McMillan-Major, and Shmargaret Shmitchell. 2021. “On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?” In *Proceedings of the 2021 ACM Conference on Fairness, Accountability, and Transparency*, 610–623. New York: Association for Computing Machinery. [https://doi.org/10.1145/3442188.3445922](https://doi.org/10.1145/3442188.3445922).
+
+  <details class="bibliography-notes">
+  <summary>Notes and comments</summary>
+
+  *Language: English*
+
+  The authors examine the environmental and social risks of large language models, including training-data bias and the tendency to mistake fluent output for understanding. Sections 4 and 6 are especially relevant to using ChatGPT and Gemini for historical place research: a plausible identification needs evidence from the diary and independent references. The article provides a critical framework; it does not evaluate the models used in this project. It complements Lang and Suárez Cronauer by examining how automated tools can reproduce existing imbalances.
+
+  *Project connection:* [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
+
+  *Course connection:* [Session 13: Data feminism](https://dhbern.github.io/introduction-to-dh/contents/sessions/13.html), which also discusses Bender et al.
+
+  </details>
+
+
 <a id="ref-craig-2025"></a>
 
 - Craig, Hugh. 2025. “The geography of tragedy: mapping allusions to places in a set of Shakespearean plays.” *Digital Scholarship in the Humanities* 40 (3): 747–761. [https://doi.org/10.1093/llc/fqaf055](https://doi.org/10.1093/llc/fqaf055).
@@ -163,6 +199,26 @@ Genre is very unclear. Although well-researched, these are largely fictional acc
 
   *Language: English
   Discussed in the [Methodological Background](https://rgermann87.github.io/FromSourceToMap/project.html#methodological-background) section.*
+
+  </details>
+
+
+<a id="ref-lang-suarez-cronauer-2026"></a>
+
+- Lang, Sarah, and Elena Suárez Cronauer. 2026. “Beyond Data Feminism. Towards Ethical Data Work in the (Digital) Humanities.” *Zeitschrift für digitale Geisteswissenschaften / Working Papers* 4. Version 1.0. Wolfenbüttel. [https://doi.org/10.17175/wp_2026](https://doi.org/10.17175/wp_2026).
+
+  <details class="bibliography-notes">
+  <summary>Notes and comments</summary>
+
+  *Language: English*
+
+  The authors extend source criticism to the processes through which historical material becomes digital data. Their discussion of archival gaps, classification and research labour shows why Data Feminism concerns power and representation throughout a project, including issues beyond gender. Particularly relevant are paragraphs 7–10, 24 and 40–43. For the Bernoulli workflow, this prompts questions about whose perspectives the diaries preserve, who prepared the annotations, and which references become visible on the map. Tent's remarks provide a historical point of connection; the article's case study concerns Romantic correspondence. These questions can guide a future review of the Bernoulli data.
+
+  The paper complements Schöch's discussion of constructed data and Andrews and van Zundert's critique of interfaces by drawing attention to the social conditions behind both.
+
+  *Project connection:* [Blind spots and source criticism](../README.md#blind-spots-and-source-criticism).
+
+  *Course connection:* [Session 13: Data feminism](https://dhbern.github.io/introduction-to-dh/contents/sessions/13.html).
 
   </details>
 

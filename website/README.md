@@ -33,12 +33,17 @@ The helper binds to `127.0.0.1`. Stop it with Ctrl+C when finished. The preview 
 | [`website/navbar-active.html`](navbar-active.html) | Highlights the current top-menu item and groups workflow pages under The guide. |
 | [`index.qmd`](../index.qmd) | The website's welcome page. |
 | [`resources.qmd`](../resources.qmd) | Script downloads and project links. |
+| [`presentation.qmd`](../presentation.qmd) | Presentation page, embedded PDF, and download links. |
 | [`D4_Literatur/BIBLIO_README.md`](../D4_Literatur/BIBLIO_README.md) | Bibliography, including the Digital Humanities references. |
 | Existing `README*.md` files | The content of the instructions; continue editing these files normally. |
 | The `.qmd` wrappers next to the READMEs | Website titles and includes; they do not duplicate the instructions. |
 | [`website/readme-links.lua`](readme-links.lua) | Converts documentation links to website pages and avoids a duplicate main heading. |
 
 `project.qmd` includes the main repository README as the About page. Instruction wrappers are placed beside their Markdown sources so that existing relative image and download paths still work. The website filter changes links only while rendering; it does not rewrite the original Markdown.
+
+`presentation.qmd` displays [`C1_Presentation/VisualisationPlaces1.pdf`](../C1_Presentation/VisualisationPlaces1.pdf). After revising the PowerPoint, export a new PDF to that path using **Slides**, with hidden slides excluded. This publishes the visible slides without speaker notes. Quarto copies the PDF through the explicit `project.resources` entry in `_quarto.yml`. Rebuild the website after updating it.
+
+The embedded PDF uses a locally bundled [PDF.js viewer](vendor/pdfjs/README.md), licensed under Apache 2.0, with site colours in [`website/pdf-viewer-theme.css`](pdf-viewer-theme.css). Both are copied through `project.resources`; the viewer does not require OneDrive or an external CDN.
 
 Run this command to create the static website:
 
