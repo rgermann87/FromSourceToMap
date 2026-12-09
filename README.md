@@ -109,6 +109,8 @@ AI provided substantial assistance with translating, structuring and revising th
 
 I supplied the source material, historical context and project requirements, directed successive revisions, and made the decisions about the intended representation. I remain responsible for interpreting the diaries, verifying code behaviour and scholarly claims, and approving the final documentation and presentation.
 
+I selected the texts for the bibliography myself and asked AI for a second opinion on some of them. Because I had limited time, I used AI to add links. AI also helped revise the English wording and provided support with specific Zotero-related questions. I remain responsible for checking the references and interpretations against the sources.
+
 The AI tools used in this project were ChatGPT and Codex (OpenAI) and Gemini (Google). Research and place-name recognition involved ChatGPT and Gemini. Programming assistance primarily involved ChatGPT, with occasional use of Gemini for specific questions. ChatGPT and Codex supported the documentation and presentation revisions, while Codex also supported the website implementation.
 
 ## Related Digital Editions

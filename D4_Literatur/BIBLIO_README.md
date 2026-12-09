@@ -137,6 +137,8 @@
 
   </details>
 
+<a id="ref-germann-2019"></a>
+
 - Germann, Raphael. „Klientelismus und Freundschaft. Die Tauschverhältnisse im Briefwechsel zwischen Albrecht von Haller und Vinzenz Bernhard Tscharner“. Master thesis, Bern, 2019.
 
   <details class="bibliography-notes">
@@ -262,3 +264,36 @@ The introduction to the [Gedenkbuch edited by Carl Albrecht Bernoulli (1922, pp.
 [Lang and Suárez Cronauer (2026)](#ref-lang-suarez-cronauer-2026) extend this reflection to the selection, classification and labour involved in producing digital data. [Bender et al. (2021)](#ref-bender-2021) add a critique of bias and apparently convincing language-model output. For this project, these perspectives support documenting interpretive decisions and checking AI-assisted place identifications against diary passages and independent references. More detailed comments and source locations are included with the individual entries above.
 
 # Workflow
+
+## 1. Selecting the literature
+
+I first decided which topics to cover and which works to include. For [Digital Humanities](#digital-humanities), I used texts we had read in the course. For the [Bernoulli biographies](#biography), I also included works that raise questions of [source criticism](#blind-spots-and-source-criticism). For the [Grand Tour](#grand-tour), I drew on well-known general studies that I had encountered through Wikipedia, lectures and [my own master's thesis](#ref-germann-2019). I borrowed these works from the library and reviewed them before including them in the bibliography.
+
+## 2. Zotero
+
+In [Zotero](https://www.zotero.org/), I created three collections for this assignment: Digital Humanities, Bernoulli and Grand Tour.
+
+### Copying entries from the group library
+
+The Digital Humanities texts were already available in the [`dh_unibe` group library](https://www.zotero.org/groups/2386895/dh_unibe/), which I had added to Zotero as part of the course. I copied the relevant entries into my assignment collection using copy and paste or drag and drop. The entry for [Andrews and van Zundert (2018)](#ref-andrews-van-zundert-2018) required several manual corrections.
+
+### Adding items by identifier
+
+For books with an ISBN or another supported identifier, I used Zotero's [Add Item by Identifier](https://www.zotero.org/support/adding_items_to_zotero#add_item_by_identifier) feature. This worked well for most titles. One recently published title was not recognised on the first attempt, but importing it worked when I tried again. I could not determine whether its metadata were not yet available or whether there had been an import problem.
+
+### Saving entries through Firefox
+
+For works without a usable ISBN, including older publications and entries in the [Historisches Lexikon der Schweiz (HLS)](https://hls-dhs-dss.ch/), I used the [Zotero Connector for Firefox](https://www.zotero.org/download/) to save bibliographic details from webpages. The import worked particularly well for records from the [Bayerische Staatsbibliothek](https://www.bsb-muenchen.de/). Records from [swisscollections](https://swisscollections.ch/) needed minor corrections. For the HLS entries I imported, I had to add the author and the article's publication date manually.
+
+### Adding an entry manually
+
+I entered the bibliographic details of [my master's thesis](#ref-germann-2019) manually.
+
+## 3. Creating the Markdown bibliography
+
+I selected all items in each collection and used Zotero's [Create Bibliography from Item(s)](https://www.zotero.org/support/creating_bibliographies) command from the right-click menu. I kept the preset citation style, *Chicago Manual of Style, 18th edition (shortened notes and bibliography)*. I copied the formatted references to the clipboard and pasted them into this Markdown file. Within the Bernoulli section, I grouped the entries under [Biography](#biography) and [Popular historical fiction](#popular-historical-fiction).
+
+Although we explored the Zotero API in [DH Lab Session 6: Introduction to APIs](https://dhbern.github.io/dh-lab/contents/sessions/06.html), I chose to transfer the references manually. The bibliography was small enough to manage this way, and I wanted to add notes and comments on individual works directly in this file.
+
+
+AI assistance used in preparing this bibliography is documented in the [Use of Generative AI](../README.md#use-of-generative-ai) declaration.
