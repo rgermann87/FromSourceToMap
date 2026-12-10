@@ -293,7 +293,7 @@ I entered the bibliographic details of [my master's thesis](#ref-germann-2019) m
 
 I selected all items in each collection and used Zotero's [Create Bibliography from Item(s)](https://www.zotero.org/support/creating_bibliographies) command from the right-click menu. I kept the preset citation style, *Chicago Manual of Style, 18th edition (shortened notes and bibliography)*. I copied the formatted references to the clipboard and pasted them into this Markdown file. Within the Bernoulli section, I grouped the entries under [Biography](#biography) and [Popular historical fiction](#popular-historical-fiction).
 
-Although we explored the Zotero API in [DH Lab Session 6: Introduction to APIs](https://dhbern.github.io/dh-lab/contents/sessions/06.html), I chose to transfer the references manually. The bibliography was small enough to manage this way, and I wanted to add notes and comments on individual works directly in this file.
+Although we explored the Zotero API in [DH Lab Session 6: Introduction to APIs](https://dhbern.github.io/dh-lab/contents/sessions/06.html), I chose to copy the formatted references from Zotero and paste them into this Markdown file. The bibliography was small enough to manage this way, and I wanted to add notes and comments on individual works directly in this file.
 
 
 AI assistance used in preparing this bibliography is documented in the [Use of Generative AI](../README.md#use-of-generative-ai) declaration.
