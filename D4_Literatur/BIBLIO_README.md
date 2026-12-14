@@ -34,9 +34,9 @@
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
 
-  *Language: German
+  *Language: German*
   
-  HLS entry; other languages are possible.*
+  HLS entry; other languages are possible.
 
   </details>
 
@@ -45,9 +45,9 @@
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
 
-  *Language: German
+  *Language: German*
   
-  HLS entry; other languages are possible.*
+  HLS entry; other languages are possible.
 
   </details>
 
