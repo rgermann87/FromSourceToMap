@@ -35,6 +35,7 @@
   <summary>Notes and comments</summary>
 
   *Language: German
+  
   HLS entry; other languages are possible.*
 
   </details>
@@ -45,6 +46,7 @@
   <summary>Notes and comments</summary>
 
   *Language: German
+  
   HLS entry; other languages are possible.*
 
   </details>
@@ -85,6 +87,7 @@
   <summary>Notes and comments</summary>
 
   *Language: German
+  
   An entertaining historical novel about Daniel Bernoulli (well-researched, but partly fictional).*
 
   </details>
@@ -144,8 +147,9 @@
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
 
-  *Language: German
-  In the thesis, Chapter 4.2 (“Grand Tour,” p. 58) describes the Grand Tour undertaken by Vinzent Bernhard Tscharner, who traveled through Holland, on to England, and then to France (there are many parallels to other educational journeys in the 18th century). [Abbreviated online version of the chapter](https://republique-des-lettres.ch/edition/haller-tscharner/content/h-2?page=1).*
+  *Language: German*
+  
+  In the thesis, Chapter 4.2 (“Grand Tour,” p. 58) describes the Grand Tour undertaken by Vinzent Bernhard Tscharner, who traveled through Holland, on to England, and then to France (there are many parallels to other educational journeys in the 18th century). [Abbreviated online version of the chapter](https://republique-des-lettres.ch/edition/haller-tscharner/content/h-2?page=1).
 
   </details>
 
