@@ -97,6 +97,16 @@ The map depends on the source annotations and coordinate choices. Route lines di
 
 Further work may include checking more passages against the map, improving the documentation of uncertain identifications and coordinate choices, and extending the worked examples to additional diaries.
 
+## Reflection and lessons learned
+
+One lesson concerned the consistent use of reference data and place identifiers. The published script retrieves data from GeoNames for populated places; for other place types, information was mainly entered manually, often by copying and pasting. Corresponding Wikidata records are now available for the project, but the script still needs to be adapted to use them. I plan to keep the option of adding project-specific places and making manual corrections.
+
+I also learned that the documentation needs to be updated alongside changes to the data and scripts. This takes time, but makes it clearer which stage of the workflow the guide describes.
+
+I initially imported both complete CSV files into Nodegoat and only then noticed that further adjustments were needed. Next time, I would first use a small test dataset to check the model and import settings before importing the full files.
+
+I would also plan the relationship between the TEI and Nodegoat models earlier. The models, shown on slides 7 and 12 of the [published presentation](https://rgermann87.github.io/FromSourceToMap/presentation.html), serve different purposes: TEI encodes the diary text and its links to registers, while Nodegoat organises extracted place occurrences for visualisation. This adaptation worked for the prototype. For a future project, I would consider separate CSV imports for person and place-register entries, while keeping each place occurrence as a distinct record.
+
 ## Use of Generative AI
 
 This project involved iterative collaboration with generative AI. The extent of assistance varied across the different stages of the workflow.
@@ -105,7 +115,7 @@ I developed the original place-register Python script independently over approxi
 
 AI assisted with research into historical places and with parts of place-name recognition. Some suggestions contained incorrect or invented identifications, demonstrating the need to check results against the diary passages and independent reference material.
 
-AI provided substantial assistance with translating, structuring and revising the English documentation, explaining the Python scripts, and implementing and adapting the Quarto website. Further assistance covered presentation wording, speaker notes and layout adjustments. AI also helped assess the relevance of research literature and draft the methodological discussion and references.
+AI provided substantial assistance with translating, structuring and revising the English documentation, including explanations of the Python scripts and workflow. These explanations were partly based on German documentation that I had written earlier. AI also provided extensive support with implementing and adapting the Quarto website. For the presentation, AI helped fine-tune the wording and speaker notes, adjust the layout, and shorten the spoken text. Estimated speaking times helped adapt the text for a ten-minute presentation.
 
 After trying to match the website's colours to those of the BEBB edition's website, I felt that the result did not quite suit this guide. As an experiment, I asked Codex (GPT 6.1 Sol) to choose a colour palette and explain the reasons for its choice. The palette and its rationale are documented under [Colour choices](https://github.com/rgermann87/FromSourceToMap/blob/main/website/README.md#colour-choices) in the website documentation.
 
