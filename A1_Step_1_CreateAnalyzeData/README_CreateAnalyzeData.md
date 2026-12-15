@@ -16,7 +16,9 @@ The examples below use the diaries of Jacob I and Niclaus I Bernoulli. Their tra
 
 First establish what is already available: facsimiles, a transcription, TEI markup, and a place register. If you start with images or unstructured text, prepare and review a transcription before adding place annotations.
 
-In the Bernoulli example, the original handwritten diaries and older typewritten transcriptions were scanned. OCR was applied only to the typewritten pages. The manuscript images provide the basis for checking the transcribed wording.
+For the two Bernoulli travel diaries, I had access to preliminary XML transcriptions prepared by Sulamith Gehr from older typewritten transcriptions. I also had scans of the original diaries for checking the wording.
+
+If no transcription is available, HTR (handwritten text recognition) can assist with handwritten sources, while OCR (optical character recognition) can be used for printed or typewritten text. Either output needs to be reviewed against the source images.
 
 Check that place names are marked consistently as `<rs type="place">` and linked to the correct register entries through their `key` attributes. A historical spelling in the diary and a modern name in the register can refer to the same place. The link should identify the place without replacing the original wording of the transcription.
 

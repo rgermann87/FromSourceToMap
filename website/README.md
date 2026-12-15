@@ -55,6 +55,20 @@ quarto render
 
 Output goes to `_site/`. The output and local Quarto cache are ignored by Git. Use a local HTTP preview for search and other browser features; opening `_site/index.html` directly is useful for a quick look but may limit those features.
 
+## Colour choices
+
+Codex selected this palette for a design experiment requested by Raphael Germann. The aim is to relate the guide to the [BEBB edition](https://bebb.unibas.ch/) while giving its documentation a recognisable identity. The reasons below describe the intended visual effect.
+
+| Colour | Role | Reason for the choice |
+|---|---|---|
+| Paper white `#faf8f3` | Main background | A restrained reference to the paper sources, with a plain surface for reading the instructions. |
+| Dark ink `#302e2a` | Header, headings and body text | A strong contrast against the pale background, forming a quiet frame around the colourful map and source images. |
+| Brick red `#8c3b2e` | Links, buttons and active sidebar items | An accent related to the red used by the BEBB, making interactive elements distinct from ordinary text. |
+| Light sand `#eeeae2` | Sidebar and PDF toolbar | A subtle separation between navigation and content that belongs to the same warm palette. |
+| Pale peach `#ffe3cb` | Active and hovered header links | A light accent that remains legible against the dark header; the existing underline identifies the active page. |
+
+The experiment changes colours throughout the website and PDF viewer. Fonts, spacing, navigation order and responsive layout follow the existing design. Colour settings are in `_quarto.yml`, `website/styles.scss` and `website/pdf-viewer-theme.css`.
+
 ## Publish on GitHub Pages
 
 The [publishing workflow](../.github/workflows/publish.yml) installs Quarto 1.11.9, renders the complete website, and deploys the generated `_site/` directory. It runs whenever changes are pushed to `main` and can also be started manually. Code execution remains disabled by the project's `execute: eval: false` setting.

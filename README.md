@@ -107,6 +107,8 @@ AI assisted with research into historical places and with parts of place-name re
 
 AI provided substantial assistance with translating, structuring and revising the English documentation, explaining the Python scripts, and implementing and adapting the Quarto website. Further assistance covered presentation wording, speaker notes and layout adjustments. AI also helped assess the relevance of research literature and draft the methodological discussion and references.
 
+After trying to match the website's colours to those of the BEBB edition's website, I felt that the result did not quite suit this guide. As an experiment, I asked Codex (GPT 6.1 Sol) to choose a colour palette and explain the reasons for its choice. The palette and its rationale are documented under [Colour choices](https://github.com/rgermann87/FromSourceToMap/blob/main/website/README.md#colour-choices) in the website documentation.
+
 I supplied the source material, historical context and project requirements, directed successive revisions, and made the decisions about the intended representation. I remain responsible for interpreting the diaries, verifying code behaviour and scholarly claims, and approving the final documentation and presentation.
 
 I selected the texts for the bibliography myself and asked AI for a second opinion on some of them. Because I had limited time, I used AI to add links. AI also helped revise the English wording and provided support with specific Zotero-related questions. I remain responsible for checking the references and interpretations against the sources.
