@@ -1,5 +1,9 @@
 # 1.1 Create a place register
 
+> **Documentation status**
+>
+> This page describes an earlier version of the place-register workflow. The BEBB project now uses Wikidata alongside GeoNames as sources of reference data for places, including types other than populated places. The script included here has not yet been updated to incorporate Wikidata, so parts of this guide no longer reflect the current project workflow.
+
 A place register identifies the locations mentioned in the source texts and supplies the coordinates needed for later visualisation. This example uses [1_Aufnahme_Orte_versionDataWIP_1.0.py](1_Aufnahme_Orte_versionDataWIP_1.0.py) to create one XML file per place in the BEBB project.
 
 A register entry describes a place, whereas a place reference describes an occurrence of that place in a diary. Several references can therefore point to the same register entry. Whether a place was visited or merely mentioned is recorded in the diary's markup, not in the register.
