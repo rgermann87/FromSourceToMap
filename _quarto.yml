@@ -48,6 +48,8 @@ website:
         href: A1_Step_1_CreateAnalyzeData/index.qmd
       - text: "Resources"
         href: resources.qmd
+      - text: "Presentation"
+        href: presentation.qmd
       - text: "Bibliography"
         href: D4_Literatur/index.qmd
       - text: '![University of Bern – DH Lab](/B1_images/Logos/unibe.svg){.navbar-institution-logo .navbar-logo-unibe}'
