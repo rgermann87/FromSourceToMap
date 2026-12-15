@@ -1,12 +1,12 @@
 /* From Source to Map: custom colours for the bundled PDF.js viewer. */
 :root {
   color-scheme: light;
-  --main-color: #263740;
-  --body-bg-color: #e9f0f2;
-  --toolbar-bg-color: #edf4f6;
-  --toolbar-icon-bg-color: #17647a;
-  --button-primary-bg-color: #17647a;
-  --progressBar-color: #17647a;
+  --main-color: #2d2b26;
+  --body-bg-color: #ecece6;
+  --toolbar-bg-color: #f3f3ee;
+  --toolbar-icon-bg-color: #393939;
+  --button-primary-bg-color: #393939;
+  --progressBar-color: #393939;
 }
 
-#toolbarContainer { border-bottom: 1px solid #94b6c2; }
+#toolbarContainer { border-bottom: 1px solid #b2b2a8; }

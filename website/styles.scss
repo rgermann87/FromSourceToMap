@@ -2,13 +2,20 @@
 $font-family-sans-serif: "Segoe UI", -apple-system, BlinkMacSystemFont, Arial, sans-serif;
 $font-family-monospace: "Cascadia Code", Consolas, monospace;
 $font-size-base: 1.04rem;
-$body-color: #263740;
-$headings-color: #173e49;
-$link-color: #17647a;
-$primary: #17647a;
-$body-bg: #ffffff;
-$border-color: #dce4e7;
-$code-bg: #f3f6f8;
+// Charcoal and warm neutrals, inspired by the BEBB website.
+$body-color: #2d2b26;
+$headings-color: #2d2b26;
+$link-color: #393939;
+$link-hover-color: #111111;
+$primary: #393939;
+$secondary: #666660;
+$body-bg: #fefefa;
+$border-color: #deded7;
+$code-bg: #f2f2ee;
+$code-color: #393939;
+$callout-color-note: #666660;
+$input-focus-border-color: #777771;
+$focus-ring-color: rgba(#393939, .25);
 $navbar-padding-y: .85rem;
 
 /*-- scss:rules --*/
@@ -29,10 +36,12 @@ $navbar-padding-y: .85rem;
 .navbar-bebb-title { display: block; font-weight: 700; line-height: 1.2; }
 .navbar-bebb-subtitle { white-space: nowrap; }
 .navbar .nav-link { font-size: 1rem; }
-.navbar .navbar-nav .nav-link { color: #ffffff; }
+.navbar .navbar-nav .nav-link { color: #ebecec; }
+.navbar .navbar-nav .nav-link:hover,
+.navbar .navbar-nav .nav-link:focus-visible { color: #ffffff; }
 .navbar .navbar-nav .nav-link.active,
 .navbar .navbar-nav .nav-link[aria-current="page"] {
-  color: #bce4ed;
+  color: #ffffff;
   text-decoration: underline;
   text-decoration-thickness: 2px;
   text-underline-offset: .35em;
@@ -59,7 +68,10 @@ $navbar-padding-y: .85rem;
 .sidebar-navigation .sidebar-item { font-size: .95rem; }
 .sidebar-navigation .sidebar-item-container { padding: .22rem 0; }
 .sidebar-navigation .sidebar-item-text { line-height: 1.55; }
-.sidebar-navigation a.active { color: $primary; font-weight: 650; }
+.sidebar-navigation a.active {
+  color: #222222;
+  font-weight: 650;
+}
 .sidebar-navigation .sidebar-section { margin-top: .55rem; }
 #TOC { font-size: .9rem; }
 #TOC ul { line-height: 1.6; }
@@ -71,22 +83,22 @@ h3 { margin-top: 1.55rem; }
 p, li { line-height: 1.7; }
 .quarto-title-block .quarto-title h1 { max-width: 23ch; }
 .guide-intro { padding: .8rem 0 1.1rem; }
-.guide-eyebrow { font-size: .82rem; font-weight: 650; text-transform: uppercase; letter-spacing: .095em; color: #617883; }
+.guide-eyebrow { font-size: .82rem; font-weight: 650; text-transform: uppercase; letter-spacing: .095em; color: #68685f; }
 .guide-intro h1 { font-size: clamp(2.1rem, 4vw, 3.1rem); line-height: 1.1; max-width: none; margin-top: .75rem; }
 .guide-intro > p:not(:first-child) { max-width: 40rem; }
 .guide-intro > p:has(.guide-subtitle) { max-width: none; margin: .75rem 0 1.25rem; }
-.guide-subtitle { font-size: clamp(1rem, 1.8vw, 1.3rem); font-style: italic; line-height: 1.45; color: #47606b; }
+.guide-subtitle { font-size: clamp(1rem, 1.8vw, 1.3rem); font-style: italic; line-height: 1.45; color: #55554e; }
 .guide-intro .btn { margin: .5rem .5rem .25rem 0; font-size: 1rem; padding: .55rem .9rem; }
 .guide-intro a.btn-outline-primary { background: transparent; color: $primary; border: 1px solid $primary; }
 .guide-intro a.btn-outline-primary:hover { background: $primary; color: white; }
 .guide-map { width: 100%; border: 1px solid $border-color; border-radius: 5px; }
-.guide-caption { color: #657781; font-size: .9rem; }
+.guide-caption { color: #6b6b63; font-size: .9rem; }
 .quarto-figure img, main p > img { max-width: 100%; height: auto; }
 main img { margin-top: .4rem; }
 main table { font-size: .96rem; }
 main th { color: $headings-color; }
 main td, main th { padding: .7rem .65rem !important; vertical-align: top; }
-main blockquote { border-left: 3px solid #94b6c2; background: #f7fafb; padding: .5rem 1rem; }
+main blockquote { border-left: 3px solid #b2b2a8; background: #f5f5f0; padding: .5rem 1rem; }
 main blockquote p:last-child { margin-bottom: 0; }
 details { margin: 1.2rem 0; padding: .75rem 1rem; border: 1px solid $border-color; border-radius: 5px; }
 summary { color: $primary; font-weight: 600; cursor: pointer; }
@@ -98,7 +110,7 @@ div.sourceCode { border: 1px solid $border-color; border-radius: 4px; }
 .callout { margin-top: 1.5rem; }
 .page-navigation { margin-top: 3rem; }
 .nav-footer { font-size: .9rem; }
-.footer-author { font-size: .8rem; color: #617883; }
+.footer-author { font-size: .8rem; color: #68685f; }
 .presentation-actions { margin: 1.25rem 0; }
 .presentation-actions > p { display: flex; flex-wrap: wrap; gap: .65rem; margin-bottom: 0; }
 .presentation-pdf { display: block; width: 100%; height: 75vh; min-height: 420px; border: 1px solid $border-color; border-radius: 4px; }

@@ -45,6 +45,8 @@ The helper binds to `127.0.0.1`. Stop it with Ctrl+C when finished. The preview 
 
 The embedded PDF uses a locally bundled [PDF.js viewer](vendor/pdfjs/README.md), licensed under Apache 2.0, with site colours in [`website/pdf-viewer-theme.css`](pdf-viewer-theme.css). Both are copied through `project.resources`; the viewer does not require OneDrive or an external CDN.
 
+When changing the PDF viewer colours, update the cache keys in `presentation.qmd` (`theme=...`) and `website/vendor/pdfjs/web/viewer.html` (`v=...`) to the first eight characters of the stylesheet's SHA-256 hash. This makes the browser load the revised viewer and stylesheet instead of cached colours.
+
 Run this command to create the static website:
 
 ```powershell

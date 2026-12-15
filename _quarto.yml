@@ -35,8 +35,8 @@ website:
     location: navbar
     type: overlay
   navbar:
-    background: "#173e49"
-    foreground: "#ffffff"
+    background: "#393939"
+    foreground: "#ebecec"
     title: >-
       <span class="navbar-site-title">From Source to Map</span>
       <span class="navbar-site-subtitle">Mapping the Bernoulli Itineraries – A Prototype Based on TEI Data from the BEBB</span>
@@ -71,7 +71,7 @@ website:
   sidebar:
     title: "Workflow guide"
     style: docked
-    background: "#f5f7f8"
+    background: "#f3f3ef"
     collapse-level: 2
     contents:
       - text: "Welcome"
