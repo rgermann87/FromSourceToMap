@@ -86,9 +86,9 @@
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
 
-  *Language: German
+  *Language: German*
   
-  An entertaining historical novel about Daniel Bernoulli (well-researched, but partly fictional).*
+  An entertaining historical novel about Daniel Bernoulli (well-researched, but partly fictional).
 
   </details>
 
@@ -267,7 +267,7 @@ The introduction to the [Gedenkbuch edited by Carl Albrecht Bernoulli (1922, pp.
 
 [Lang and Suárez Cronauer (2026)](#ref-lang-suarez-cronauer-2026) extend this reflection to the selection, classification and labour involved in producing digital data. [Bender et al. (2021)](#ref-bender-2021) add a critique of bias and apparently convincing language-model output. For this project, these perspectives support documenting interpretive decisions and checking AI-assisted place identifications against diary passages and independent references. More detailed comments and source locations are included with the individual entries above.
 
-# Workflow
+# Workflow of bibliography
 
 ## 1. Selecting the literature
 
