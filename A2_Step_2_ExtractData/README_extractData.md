@@ -30,7 +30,8 @@ Each CSV row represents one occurrence of a place in the diary. Where a visit me
 Separate journey-segment files produced previously belong to an earlier workflow. The current example uses the combined structure described here.
 
 ## Script structure
->Although the Python code is displayed, it cannot be executed as it can in Jupyter Notebook.
+
+> I was introduced to Jupyter Notebook in a short course. Since the Python scripts were already in place, I kept the existing workflow for this project. The code excerpts below explain the [complete script](XML_Datenherausziehen.py), which is run separately in a local Python environment.
 
 ### 1. Required libraries
 

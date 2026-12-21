@@ -40,7 +40,7 @@
 
   </details>
 
-- Nagel, Fritz. „Bernoulli, Nicolaus“. [hls-dhs-dss.ch, 11. Juni 2004. https://hls-dhs-dss.ch/articles/023986/](2004-06-11/hls-dhs-dss.ch, 11. Juni 2004. https://hls-dhs-dss.ch/articles/023986/2004-06-11/).
+- Nagel, Fritz. „Bernoulli, Nicolaus“. hls-dhs-dss.ch, 11. Juni 2004. [https://hls-dhs-dss.ch/articles/023986/2004-06-11/](https://hls-dhs-dss.ch/articles/023986/2004-06-11/).
 
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
@@ -51,7 +51,7 @@
 
   </details>
 
-- Nagel, Fritz. „Die Mathematiker Bernoulli und Berlin“. In Schweizer im Berlin des 18. Jahrhunderts, herausgegeben von Martin Fontius und Helmut Holzhey. Akademie Verlag, 1996.
+- Nagel, Fritz. „Die Mathematiker Bernoulli und Berlin“. In *Schweizer im Berlin des 18. Jahrhunderts*, herausgegeben von Martin Fontius und Helmut Holzhey. Akademie Verlag, 1996.
 
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
@@ -288,6 +288,8 @@ For books with an ISBN or another supported identifier, I used Zotero's [Add Ite
 ### Saving entries through Firefox
 
 For works without a usable ISBN, including older publications and entries in the [Historisches Lexikon der Schweiz (HLS)](https://hls-dhs-dss.ch/), I used the [Zotero Connector for Firefox](https://www.zotero.org/download/) to save bibliographic details from webpages. The import worked particularly well for records from the [Bayerische Staatsbibliothek](https://www.bsb-muenchen.de/). Records from [swisscollections](https://swisscollections.ch/) needed minor corrections. For the HLS entries I imported, I had to add the author and the article's publication date manually.
+
+Several details in the bibliographic entry for Nagel (1996) needed manual correction. I only noticed this after copying the references from Zotero into this Markdown file and corrected the entry afterwards.
 
 ### Adding an entry manually
 
