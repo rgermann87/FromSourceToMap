@@ -30,6 +30,7 @@ Each CSV row represents one occurrence of a place in the diary. Where a visit me
 Separate journey-segment files produced previously belong to an earlier workflow. The current example uses the combined structure described here.
 
 ## Script structure
+>Although the Python code is displayed, it cannot be executed as it can in Jupyter Notebook.
 
 ### 1. Required libraries
 

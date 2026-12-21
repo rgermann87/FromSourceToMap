@@ -29,7 +29,7 @@
 
   </details>
 
-- Nagel, Fritz. „Bernoulli, Jacob“. hls-dhs-dss.ch, 11. Juni 2004. https://hls-dhs-dss.ch/articles/023988/2004-06-11/.
+- Nagel, Fritz. „Bernoulli, Jacob“. hls-dhs-dss.ch, 11. Juni 2004. [https://hls-dhs-dss.ch/articles/023988/2004-06-11/](https://hls-dhs-dss.ch/articles/023988/2004-06-11/).
 
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
@@ -40,7 +40,7 @@
 
   </details>
 
-- Nagel, Fritz. „Bernoulli, Nicolaus“. hls-dhs-dss.ch, 11. Juni 2004. https://hls-dhs-dss.ch/articles/023986/2004-06-11/.
+- Nagel, Fritz. „Bernoulli, Nicolaus“. [hls-dhs-dss.ch, 11. Juni 2004. https://hls-dhs-dss.ch/articles/023986/](2004-06-11/hls-dhs-dss.ch, 11. Juni 2004. https://hls-dhs-dss.ch/articles/023986/2004-06-11/).
 
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>
@@ -51,7 +51,7 @@
 
   </details>
 
-- Nagel, Fritz. Die Mathematiker Bernoulli und Berlin. 1996.
+- Nagel, Fritz. „Die Mathematiker Bernoulli und Berlin“. In Schweizer im Berlin des 18. Jahrhunderts, herausgegeben von Martin Fontius und Helmut Holzhey. Akademie Verlag, 1996.
 
   <details class="bibliography-notes">
   <summary>Notes and comments</summary>

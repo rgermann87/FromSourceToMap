@@ -103,6 +103,7 @@ The following categories are used in the example register. The technical values 
 Distinguish broad cultural or historical regions from administrative units with defined boundaries. Also distinguish a river entry (`Gewaesser`) from an entry specifically describing a spring (`Quelle`). For every category, review whether its representative point supports the research question.
 
 ## Description of the Python program
+>Although the Python code is displayed, it cannot be executed as it can in Jupyter Notebook.
 
 The script runs from top to bottom. Two helper functions prepare text and check numeric input; a Tkinter dialogue selects the subtype. An `if`/`else` statement then chooses the GeoNames or manual branch. There is no separate `main()` function.
 
