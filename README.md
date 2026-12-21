@@ -2,7 +2,7 @@
 
 This repository documents a practical workflow for turning place references in historical travel diaries into a geographical visualisation. The aim is to distinguish places actually visited from places merely mentioned in the text.
 
-This workflow and its documentation were developed by **Raphael Germann** as part of the DH Lab course at the University of Bern (Autumn Semester 2026).
+This workflow and the accompanying documentation were developed by **Raphael Germann** as part of the “DH Lab” course, and the [bibliography](https://rgermann87.github.io/FromSourceToMap/D4_Literatur/) was developed as part of the “Introduction to Digital Humanities” course. Both courses were held at the University of Bern in the autumn semester of 2026.
 
 The examples draw on the travel-diary subproject of the [Basel Edition of the Bernoulli Correspondence (BEBB)](https://bebb.unibas.ch/). The BEBB is based at the Bernoulli-Euler-Zentrum of the University of Basel.
 

@@ -602,3 +602,7 @@ Check a small selection against the diary and register:
 - Final visits and omitted connections have an appropriate `Verlauf_Hinweis`. Check that missing dates have not removed stations needed to interpret the journey.
 
 For the combined map described in the next step, import `Datum`, `Latitude`, and `Longitude` into **Verortung**, and `Datum_Start`, `Datum_Ende`, and `Geometrie` into **Verlauf**. Leave the three `Punkt_` columns unmapped. Continue with [3.1 Create the data model](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step1_Model.md) and [3.2 Import the CSV](../A3_Step_3_CreateVisualisation/A1_NodegoatSubsteps/README_Step2_CSVimport.md).
+
+## Availability of the project data
+
+As agreed during a brief discussion on 16 December 2026, the CSV files generated for this project will not be published separately. The underlying editorial data are available via the [Basel Edition of the Bernoulli Correspondence (BEBB)](https://bebb.unibas.ch/exist/apps/bebb/home).
